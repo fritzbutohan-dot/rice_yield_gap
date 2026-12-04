@@ -149,7 +149,10 @@ def run_analysis(
 
 
 if __name__ == "__main__":
-    yield_panel, yield_gaps = run_analysis()
+    from src.pipeline import run_pipeline
+
+    results = run_pipeline()
+    yield_gaps = results["yield_gaps"]
 
     print("=== Equal-Province-Weighted Overall Summary (2016-2025) ===")
     equal_stats = compute_equal_province_summary(yield_gaps)
