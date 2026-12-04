@@ -2,20 +2,17 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from src.clean import clean_and_merge
-
 PROCESSED_DIR = Path(__file__).resolve().parents[1] / "data" / "processed"
-PANEL_FILE = PROCESSED_DIR / "palay_panel.csv"
+CLEAN_PANEL_FILE = PROCESSED_DIR / "palay_panel_clean.csv"
 YIELD_PANEL_FILE = PROCESSED_DIR / "palay_yield_panel.csv"
 YIELD_GAP_FILE = PROCESSED_DIR / "palay_yield_gaps.csv"
 
 
 def compute_yields(df: pd.DataFrame) -> pd.DataFrame:
-    """Compute yield (MT/ha) per province, ecosystem, and year, guarding against zero area."""
+    """Calculate yield (MT/ha) with zero-area protection."""
     out = df.copy()
-    valid_area = out["area_ha"].notna() & (out["area_ha"] > 0)
     out["yield_mt_ha"] = np.where(
-        valid_area,
+        out["area_ha"] > 0,
         out["production_mt"] / out["area_ha"],
         np.nan,
     )
@@ -23,7 +20,7 @@ def compute_yields(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def compute_yield_gaps(df_yield: pd.DataFrame) -> pd.DataFrame:
-    """Pivot Irrigated vs Rainfed yields and compute absolute and relative yield gaps."""
+    """Pivot ecosystems side-by-side and compute irrigated-vs-rainfed yield gaps."""
     pivoted = df_yield.pivot(
         index=["province", "year"],
         columns="ecosystem",
@@ -37,61 +34,135 @@ def compute_yield_gaps(df_yield: pd.DataFrame) -> pd.DataFrame:
             "Rainfed": "rainfed_yield_mt_ha",
         }
     )
-
     pivoted["yield_gap_mt_ha"] = (
         pivoted["irrigated_yield_mt_ha"] - pivoted["rainfed_yield_mt_ha"]
     )
     pivoted["yield_gap_pct"] = np.where(
-        pivoted["rainfed_yield_mt_ha"].notna() & (pivoted["rainfed_yield_mt_ha"] > 0),
+        pivoted["rainfed_yield_mt_ha"] > 0,
         (pivoted["yield_gap_mt_ha"] / pivoted["rainfed_yield_mt_ha"]) * 100.0,
         np.nan,
     )
+    return pivoted
 
-    return pivoted.sort_values(["province", "year"]).reset_index(drop=True)
+
+def summarise_provinces(df_gaps: pd.DataFrame) -> pd.DataFrame:
+    """Compute province-level mean irrigated yield, rainfed yield, gap, and matched years."""
+    valid = df_gaps.dropna(subset=["yield_gap_mt_ha"])
+    return (
+        valid.groupby("province", as_index=False)
+        .agg(
+            mean_irrigated_yield=("irrigated_yield_mt_ha", "mean"),
+            mean_rainfed_yield=("rainfed_yield_mt_ha", "mean"),
+            mean_yield_gap=("yield_gap_mt_ha", "mean"),
+            matched_years=("year", "nunique"),
+        )
+        .sort_values("mean_yield_gap", ascending=False)
+        .reset_index(drop=True)
+    )
+
+
+def compute_equal_province_summary(df_gaps: pd.DataFrame) -> dict[str, float]:
+    """Calculate equal-province-weighted overall mean yields, gap, and ratio."""
+    prov_summary = summarise_provinces(df_gaps)
+    mean_irr = float(prov_summary["mean_irrigated_yield"].mean())
+    mean_rain = float(prov_summary["mean_rainfed_yield"].mean())
+    mean_gap = float(prov_summary["mean_yield_gap"].mean())
+    return {
+        "n_provinces": int(len(prov_summary)),
+        "n_matched_obs": int(df_gaps["yield_gap_mt_ha"].notna().sum()),
+        "equal_province_irrigated_mt_ha": round(mean_irr, 4),
+        "equal_province_rainfed_mt_ha": round(mean_rain, 4),
+        "equal_province_gap_mt_ha": round(mean_gap, 4),
+        "yield_ratio": round(mean_irr / mean_rain, 4) if mean_rain > 0 else np.nan,
+    }
+
+
+def compute_annual_trend(df_gaps: pd.DataFrame) -> tuple[pd.DataFrame, dict[str, float]]:
+    """Compute annual mean yield gap across matched provinces and fit an OLS linear trend."""
+    valid = df_gaps.dropna(subset=["yield_gap_mt_ha"])
+    annual = (
+        valid.groupby("year", as_index=False)
+        .agg(
+            mean_yield_gap=("yield_gap_mt_ha", "mean"),
+            provinces=("province", "nunique"),
+            mean_irrigated_yield=("irrigated_yield_mt_ha", "mean"),
+            mean_rainfed_yield=("rainfed_yield_mt_ha", "mean"),
+        )
+        .sort_values("year")
+        .reset_index(drop=True)
+    )
+
+    x = annual["year"].to_numpy(dtype=float)
+    y = annual["mean_yield_gap"].to_numpy(dtype=float)
+    slope, intercept = np.polyfit(x, y, 1)
+    r_val = float(np.corrcoef(x, y)[0, 1])
+
+    trend_stats = {
+        "slope_mt_ha_per_year": round(float(slope), 5),
+        "intercept": round(float(intercept), 4),
+        "r_squared": round(r_val**2, 4),
+    }
+    return annual, trend_stats
+
+
+def run_balanced_panel_sensitivity(
+    df_gaps: pd.DataFrame,
+    years_required: set[int] | None = None,
+) -> dict[str, object]:
+    """Restrict analysis to provinces with valid matched data in every required year."""
+    valid = df_gaps.dropna(subset=["yield_gap_mt_ha"])
+    if years_required is None:
+        years_required = set(valid["year"].unique())
+
+    years_per_prov = valid.groupby("province")["year"].agg(set)
+    balanced_provs = years_per_prov[
+        years_per_prov.apply(lambda yrs: years_required.issubset(yrs))
+    ].index.tolist()
+
+    balanced_gaps = valid[valid["province"].isin(balanced_provs)].copy()
+    balanced_annual, balanced_trend = compute_annual_trend(balanced_gaps)
+    balanced_equal = compute_equal_province_summary(balanced_gaps)
+
+    return {
+        "balanced_provinces": balanced_provs,
+        "balanced_gaps": balanced_gaps,
+        "balanced_annual": balanced_annual,
+        "balanced_trend": balanced_trend,
+        "balanced_equal_summary": balanced_equal,
+    }
 
 
 def run_analysis(
-    panel_path: Path = PANEL_FILE,
-    save_outputs: bool = True,
+    input_path: Path = CLEAN_PANEL_FILE,
+    yield_out_path: Path = YIELD_PANEL_FILE,
+    gap_out_path: Path = YIELD_GAP_FILE,
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """Load clean panel (or generate it), compute yields and yield gaps, and save CSVs."""
-    if panel_path.exists():
-        panel = pd.read_csv(panel_path)
-    else:
-        panel = clean_and_merge(save_path=panel_path)
-
-    df_yield = compute_yields(panel)
+    """Load cleaned panel, compute yields and yield gaps, and save outputs."""
+    df_clean = pd.read_csv(input_path)
+    df_yield = compute_yields(df_clean)
     df_gaps = compute_yield_gaps(df_yield)
 
-    if save_outputs:
-        PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
-        df_yield.to_csv(YIELD_PANEL_FILE, index=False)
-        df_gaps.to_csv(YIELD_GAP_FILE, index=False)
-
+    yield_out_path.parent.mkdir(parents=True, exist_ok=True)
+    df_yield.to_csv(yield_out_path, index=False)
+    df_gaps.to_csv(gap_out_path, index=False)
     return df_yield, df_gaps
 
 
 if __name__ == "__main__":
     yield_panel, yield_gaps = run_analysis()
 
-    print(f"Yield panel shape: {yield_panel.shape[0]} rows x {yield_panel.shape[1]} cols")
-    print(f"Yield gaps shape:  {yield_gaps.shape[0]} rows x {yield_gaps.shape[1]} cols\n")
+    print("=== Equal-Province-Weighted Overall Summary (2016-2025) ===")
+    equal_stats = compute_equal_province_summary(yield_gaps)
+    for k, v in equal_stats.items():
+        print(f"  {k}: {v}")
 
-    print("=== National Mean Yield by Ecosystem (2016-2025, MT/ha) ===")
-    eco_summary = (
-        yield_panel.groupby("ecosystem")["yield_mt_ha"]
-        .agg(["count", "mean", "median", "std", "min", "max"])
-        .round(3)
-    )
-    print(eco_summary.to_string(), "\n")
+    print("\n=== Main Panel Annual Summary & Linear Trend ===")
+    annual_df, main_trend = compute_annual_trend(yield_gaps)
+    print(annual_df.round(3).to_string(index=False))
+    print("Main panel trend:", main_trend)
 
-    print("=== Top 10 Provinces by Mean Irrigated-vs-Rainfed Yield Gap (MT/ha) ===")
-    prov_gaps = (
-        yield_gaps.dropna(subset=["yield_gap_mt_ha"])
-        .groupby("province")[["irrigated_yield_mt_ha", "rainfed_yield_mt_ha", "yield_gap_mt_ha", "yield_gap_pct"]]
-        .mean()
-        .sort_values("yield_gap_mt_ha", ascending=False)
-        .head(10)
-        .round(3)
-    )
-    print(prov_gaps.to_string())
+    print("\n=== Balanced-Panel Sensitivity Check ===")
+    bal = run_balanced_panel_sensitivity(yield_gaps)
+    print(f"Provinces present in all years: {len(bal['balanced_provinces'])}")
+    print("Balanced equal-province summary:", bal["balanced_equal_summary"])
+    print("Balanced panel trend:", bal["balanced_trend"])
