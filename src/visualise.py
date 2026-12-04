@@ -17,7 +17,7 @@ FIGURES_DIR = Path(__file__).resolve().parents[1] / "reports" / "figures"
 sns.set_theme(style="whitegrid", context="notebook")
 
 
-def plot_yield_trends_by_ecosystem(
+def plot_yield_trends(
     df_yield: pd.DataFrame,
     output_dir: Path = FIGURES_DIR,
 ) -> Path:
@@ -68,7 +68,7 @@ def plot_yield_trends_by_ecosystem(
     return out_path
 
 
-def plot_top15_provincial_yield_gaps(
+def plot_top15_yield_gaps(
     df_gaps: pd.DataFrame,
     output_dir: Path = FIGURES_DIR,
 ) -> Path:
@@ -114,7 +114,7 @@ def plot_top15_provincial_yield_gaps(
     return out_path
 
 
-def plot_yield_distribution_by_ecosystem(
+def plot_yield_distribution(
     df_yield: pd.DataFrame,
     output_dir: Path = FIGURES_DIR,
 ) -> Path:
@@ -127,7 +127,9 @@ def plot_yield_distribution_by_ecosystem(
         x="ecosystem",
         y="yield_mt_ha",
         order=["Irrigated", "Rainfed"],
+        hue="ecosystem",
         palette={"Irrigated": "#1b7837", "Rainfed": "#a6dba0"},
+        legend=False,
         width=0.45,
         ax=ax,
     )
@@ -206,15 +208,15 @@ def plot_panel_comparison(
     return out_path
 
 
-def generate_figures(
+def generate_all_figures(
     df_yield: pd.DataFrame,
     df_gaps: pd.DataFrame,
     output_dir: Path = FIGURES_DIR,
 ) -> list[Path]:
     """Generate all four 300 DPI report figures and return their file paths."""
     return [
-        plot_yield_trends_by_ecosystem(df_yield, output_dir),
-        plot_top15_provincial_yield_gaps(df_gaps, output_dir),
-        plot_yield_distribution_by_ecosystem(df_yield, output_dir),
+        plot_yield_trends(df_yield, output_dir),
+        plot_top15_yield_gaps(df_gaps, output_dir),
+        plot_yield_distribution(df_yield, output_dir),
         plot_panel_comparison(df_gaps, output_dir),
     ]
