@@ -13,13 +13,14 @@ data/raw/*
 !data/processed/
 data/processed/*
 !data/processed/*.csv
-!data/processed/.gitkeep
 
-# Reports: keep figures and presentation folder structure
+# Reports: keep figures and presentation slides
 reports/*
 !reports/figures/
 reports/figures/*
 !reports/figures/*.png
 !reports/presentation/
 reports/presentation/*
+!reports/presentation/*.pdf
+!reports/presentation/*.pptx
 !reports/presentation/.gitkeep
