@@ -1,41 +1,58 @@
 # Philippine Palay Yield Gap Analysis (2016–2025)
 
-A reproducible Python data science pipeline examining the observed yield gap between **Irrigated Palay** and **Rainfed Palay** across Philippine provincial reporting units from 2016 to 2025 using Philippine Statistics Authority (PSA) OpenSTAT data.
+## What It Is
+This project measures the observed yield gap between **irrigated palay** and **rainfed palay** across Philippine provincial reporting units from 2016 to 2025, examining both geographic variation and the annual trend over the ten-year period. It uses official annual production (metric tons) and area harvested (hectares) records from the Philippine Statistics Authority (PSA) OpenSTAT database.
 
-## Research Question
-Among Philippine provincial reporting units with valid matched data, what is the observed difference between irrigated and rainfed palay yield from 2016 to 2025, how does that difference vary across reporting units, and how does the annual average gap change over time?
+### Research Question
+Among Philippine provincial reporting units with valid matched irrigated and rainfed records from 2016 to 2025, what is the observed yield gap (MT/ha) between irrigated and rainfed palay, how does it vary across reporting units, and how does the annual average gap change over time?
 
-## Key Findings
-- **Overall Yield Differential:** Across 83 matched provincial reporting units (774 valid unit-year pairs out of 870 possible slots across 87 reporting units), the equal-unit-weighted mean irrigated yield was **4.0001 MT/ha** versus **2.9727 MT/ha** for rainfed palay—a mean yield gap of **1.0274 MT/ha** (**1.3456×** yield ratio).
-- **Provincial Variation:** Davao Occidental (**3.044 MT/ha**, 7 matched years) and Davao del Sur (**2.962 MT/ha**, 9 matched years) recorded the largest mean yield gaps, while Dinagat Islands recorded the smallest (**0.168 MT/ha**, 10 matched years). Because matched-year coverage varies across reporting units (1 to 10 years), rankings should be interpreted alongside coverage counts.
-- **Temporal Trend & Sensitivity:** The annual mean yield gap narrowed descriptively from **1.102 MT/ha** in 2016 to **0.843 MT/ha** in 2025 at an OLS linear slope of **−0.03372 MT/ha per year** ($R^2 = 0.8359$), driven primarily by faster gains in rainfed yield (+0.461 MT/ha) than irrigated yield (+0.201 MT/ha) between 2020 and 2022. Both the balanced-panel check (71 units across all 10 years: **−0.03091 MT/ha/yr**, $R^2 = 0.8842$) and the 2025-exclusion sensitivity check (2016–2024: **−0.03649 MT/ha/yr**, $R^2 = 0.8268$) confirm the same downward direction.
-- **Scope & Caveats:** Results represent observational administrative aggregates across provinces and independent cities reported at the provincial level (e.g., City of Davao, Zamboanga City) and do not establish causal effects of irrigation.
+### Key Finding
+Across **83 matched Philippine provincial reporting units** (774 valid unit-year pairs from 2016 to 2025), **irrigated palay consistently outyielded rainfed palay** at an equal-unit-weighted mean of **4.00 MT/ha** (`4.0001 MT/ha`) compared to **2.97 MT/ha** (`2.9727 MT/ha`) for rainfed palay—a mean yield gap of **1.03 MT/ha** (`1.0274 MT/ha`, or a **1.35×** yield ratio). Over the ten-year period, the annual average gap narrowed descriptively at **−0.034 MT/ha per year** ($R^2 = 0.84$), though these observational administrative aggregates do not establish causal effects of irrigation and reflect unequal year coverage (1–10 years) across units.
 
-## Data Sources & Provenance
-- **Source:** Philippine Statistics Authority (PSA) OpenSTAT (`https://openstat.psa.gov.ph/`) — Agriculture, Forestry and Fisheries database
-- **Tables:**
-  - *Palay and Corn: Volume of Production in Metric Tons by Ecosystem/Croptype, Quarter, Semester, Region and Province* (Annual, 2016–2025)
-  - *Palay and Corn: Area Harvested in Hectares by Ecosystem/Croptype, Quarter, Semester, Region and Province* (Annual, 2016–2025)
-- **Raw Data Policy:** Frozen original CSV exports are archived untouched in `data/raw/` (`psa_palay_production.csv` and `psa_palay_area.csv`). Regional/national totals and sub-annual observations are filtered out, and all transformations happen programmatically in `src/`.
+![Annual Palay Yield Gap Trend (2016–2025)](reports/figures/fig1_annual_trend.png)
+*(Optional: Update the filename above to match your primary trend or summary figure in `reports/figures/`.)*
+
+---
+
+## Data Source & Provenance
+All raw inputs originate from the **Philippine Statistics Authority (PSA) OpenSTAT** portal (*Agriculture, Forestry, Fisheries > Crops > Palay and Corn*):
+* **Production:** Annual Palay Production by Ecosystem (Irrigated vs. Rainfed), Province, and Year (in Metric Tons).
+* **Area Harvested:** Annual Palay Area Harvested by Ecosystem (Irrigated vs. Rainfed), Province, and Year (in Hectares).
+
+> **Note on Raw Data:** Raw CSV exports are stored unmodified in `data/raw/` (`<your_production_file>.csv` and `<your_area_file>.csv`). If reproducing from scratch via OpenSTAT, export provincial-level annual tables covering 2016–2025 for both ecosystems and place them in `data/raw/` prior to running the pipeline.
+
+---
+
+## How to Run It
+Commands below are tested from a fresh clone in order:
+
+1. **Clone the repository and create a virtual environment:**
+   ```bash
+   git clone <repository-url>
+   cd rice_yield_gap
+   python -m venv .venv
 
 ## Project Structure
+
 ```text
 rice_yield_gap/
 ├── data/
-│   ├── raw/                  # Unmodified PSA OpenSTAT CSV exports (read-only)
-│   └── processed/            # Cleaned panel, yield panel, and yield gap CSVs
+│   ├── raw/                  # Read-only PSA OpenSTAT CSV exports (never edited)
+│   └── processed/            # Pipeline outputs: cleaned panel, yield panel, yield gaps
 ├── notebooks/
-│   └── 01_analysis.ipynb     # Full narrative report, inline tables, and diagnostics
+│   └── 01_analysis.ipynb     # Narrative walkthrough, diagnostics, and Figure 5
 ├── reports/
-│   └── figures/              # Saved 300 DPI figures (Figures 1–4 from pipeline; Figure 5 from notebook)
+│   ├── figures/              # Saved 300 DPI figures (Figures 1–4 from pipeline; Figure 5 from notebook)
+│   └── presentation/         # Presentation slides and summary deliverables
 ├── src/
 │   ├── __init__.py
-│   ├── load.py               # Schema validation and raw CSV ingestion
-│   ├── clean.py              # Reshaping, geographic standardization, and merging
+│   ├── load.py               # Schema checks and raw CSV ingestion
+│   ├── clean.py              # Reshaping, geographic standardisation, and panel merge
 │   ├── analyse.py            # Yield (MT/ha), yield gaps, summaries, and trend checks
-│   ├── visualise.py          # Matplotlib/Seaborn chart generation
-│   └── pipeline.py           # End-to-end workflow orchestrator
+│   ├── visualise.py          # Labelled Matplotlib/Seaborn figures
+│   └── pipeline.py           # End-to-end entry point (main)
 ├── tests/
-│   └── test_pipeline.py      # Automated pytest suite on schema & hand-built fixtures
+│   └── test_pipeline.py      # Pytest invariants and hand-built fixtures
+├── .gitignore
 ├── README.md
-└── requirements.txt          # Pinned Python dependencies
+└── requirements.txt          # Pinned package versions
