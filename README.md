@@ -17,7 +17,7 @@ All raw inputs originate from the **Philippine Statistics Authority (PSA) OpenST
 * **Production:** Annual Palay Production by Ecosystem (Irrigated vs. Rainfed), Province, and Year (in Metric Tons).
 * **Area Harvested:** Annual Palay Area Harvested by Ecosystem (Irrigated vs. Rainfed), Province, and Year (in Hectares).
 
-> **Note on Raw Data:** Raw CSV exports are stored unmodified in `data/raw/` (`<your_production_file>.csv` and `<your_area_file>.csv`). If reproducing from scratch via OpenSTAT, export provincial-level annual tables covering 2016–2025 for both ecosystems and place them in `data/raw/` prior to running the pipeline.
+> **Note on Raw Data:** Raw CSV exports are stored unmodified in `data/raw/` (`psa_palay_production.csv` and `psa_palay_area.csv`). If reproducing from scratch via OpenSTAT, export provincial-level annual tables covering 2016–2025 for both ecosystems and place them in `data/raw/` prior to running the pipeline.
 
 ---
 
@@ -26,7 +26,7 @@ Commands below are tested from a fresh clone in order:
 
 1. **Clone the repository and create a virtual environment:**
    ```bash
-   git clone <repository-url>
+   git https://github.com/fritzbutohan-dot/rice_yield_gap.git
    cd rice_yield_gap
    python -m venv .venv
 
