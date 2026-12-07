@@ -1,8 +1,11 @@
-.venv/
-__pycache__/
-*.pyc
-.pytest_cache/
-.ipynb_checkpoints/
-data/raw/*.csv
-data/
-reports/
+# Ignore processed/regenerated data, but keep raw PSA inputs
+data/*
+!data/raw/
+data/raw/*
+!data/raw/*.csv
+
+# Ignore presentation drafts, but keep generated report figures
+reports/*
+!reports/figures/
+reports/figures/*
+!reports/figures/*.png
