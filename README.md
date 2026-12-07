@@ -9,8 +9,6 @@ Among Philippine provincial reporting units with valid matched irrigated and rai
 ### Key Finding
 Across **83 matched Philippine provincial reporting units** (774 valid unit-year pairs from 2016 to 2025), **irrigated palay consistently outyielded rainfed palay** at an equal-unit-weighted mean of **4.00 MT/ha** (`4.0001 MT/ha`) compared to **2.97 MT/ha** (`2.9727 MT/ha`) for rainfed palay—a mean yield gap of **1.03 MT/ha** (`1.0274 MT/ha`, or a **1.35×** yield ratio). Over the ten-year period, the annual average gap narrowed descriptively at **−0.034 MT/ha per year** ($R^2 = 0.84$), though these observational administrative aggregates do not establish causal effects of irrigation and reflect unequal year coverage (1–10 years) across units.
 
-![Annual Palay Yield Gap Trend (2016–2025)](reports/figures/fig1_annual_trend.png)
-*(Optional: Update the filename above to match your primary trend or summary figure in `reports/figures/`.)*
 
 ---
 
