@@ -36,8 +36,6 @@ rice_yield_gap/
 │   ├── visualise.py          # Matplotlib/Seaborn chart generation
 │   └── pipeline.py           # End-to-end workflow orchestrator
 ├── tests/
-│   ├── test_analyse.py
-│   ├── test_clean.py
 │   └── test_pipeline.py      # Automated pytest suite on schema & hand-built fixtures
 ├── README.md
 └── requirements.txt          # Pinned Python dependencies
