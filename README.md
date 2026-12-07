@@ -26,7 +26,7 @@ Commands below are tested from a fresh clone in order:
 
 1. **Clone the repository and create a virtual environment:**
    ```bash
-   git https://github.com/fritzbutohan-dot/rice_yield_gap.git
+   git clone https://github.com/fritzbutohan-dot/rice_yield_gap.git
    cd rice_yield_gap
    python -m venv .venv
 
