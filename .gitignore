@@ -5,13 +5,14 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 
-# Data: keep raw CSVs and empty processed/ folder structure, ignore generated CSVs
+# Data: keep raw and processed CSVs
 data/*
 !data/raw/
 data/raw/*
 !data/raw/*.csv
 !data/processed/
 data/processed/*
+!data/processed/*.csv
 !data/processed/.gitkeep
 
 # Reports: keep figures and presentation folder structure

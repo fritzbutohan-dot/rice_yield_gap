@@ -1,0 +1,1741 @@
+province,ecosystem,year,production_mt,area_ha
+Abra,Irrigated,2016,44332.0,14919.0
+Abra,Irrigated,2017,48119.0,14934.0
+Abra,Irrigated,2018,42945.0,14480.0
+Abra,Irrigated,2019,57228.0,14549.0
+Abra,Irrigated,2020,56343.5,14548.87
+Abra,Irrigated,2021,60099.0,14549.27
+Abra,Irrigated,2022,55337.0,14548.9
+Abra,Irrigated,2023,53681.95,14548.63
+Abra,Irrigated,2024,48837.6,14590.93
+Abra,Irrigated,2025,51901.3,14591.0
+Abra,Rainfed,2016,20827.0,9074.0
+Abra,Rainfed,2017,21358.0,9080.0
+Abra,Rainfed,2018,19175.0,9061.0
+Abra,Rainfed,2019,25201.69,8993.0
+Abra,Rainfed,2020,27323.6,8833.8
+Abra,Rainfed,2021,30335.39,8834.14
+Abra,Rainfed,2022,21584.0,7246.65
+Abra,Rainfed,2023,20733.03,7247.36
+Abra,Rainfed,2024,20027.0,7247.0
+Abra,Rainfed,2025,21426.3,7247.0
+Agusan del Norte,Irrigated,2016,72762.0,20567.0
+Agusan del Norte,Irrigated,2017,66210.0,18256.0
+Agusan del Norte,Irrigated,2018,66036.0,17595.0
+Agusan del Norte,Irrigated,2019,65756.0,18241.0
+Agusan del Norte,Irrigated,2020,62796.68,18308.0
+Agusan del Norte,Irrigated,2021,56894.0,17393.0
+Agusan del Norte,Irrigated,2022,64808.16,19151.77
+Agusan del Norte,Irrigated,2023,69718.1,19977.0
+Agusan del Norte,Irrigated,2024,70421.55,20016.0
+Agusan del Norte,Irrigated,2025,71458.0,20036.0
+Agusan del Norte,Rainfed,2016,14550.0,5201.0
+Agusan del Norte,Rainfed,2017,14742.0,4834.0
+Agusan del Norte,Rainfed,2018,15351.78,5002.0
+Agusan del Norte,Rainfed,2019,13111.0,4079.23
+Agusan del Norte,Rainfed,2020,7696.74,2520.0
+Agusan del Norte,Rainfed,2021,7775.0,2975.0
+Agusan del Norte,Rainfed,2022,10405.74,3544.33
+Agusan del Norte,Rainfed,2023,13272.28,4379.0
+Agusan del Norte,Rainfed,2024,13447.6,4380.0
+Agusan del Norte,Rainfed,2025,13528.0,4371.0
+Agusan del Sur,Irrigated,2016,123306.0,34712.0
+Agusan del Sur,Irrigated,2017,132396.0,36609.0
+Agusan del Sur,Irrigated,2018,143730.85,39757.0
+Agusan del Sur,Irrigated,2019,111011.1,32694.0
+Agusan del Sur,Irrigated,2020,150335.0,43210.0
+Agusan del Sur,Irrigated,2021,136558.65,38585.0
+Agusan del Sur,Irrigated,2022,143687.3,39656.0
+Agusan del Sur,Irrigated,2023,162493.78,45242.0
+Agusan del Sur,Irrigated,2024,166765.4,44514.0
+Agusan del Sur,Irrigated,2025,162580.08,44529.0
+Agusan del Sur,Rainfed,2016,99114.0,37579.0
+Agusan del Sur,Rainfed,2017,114957.0,43440.0
+Agusan del Sur,Rainfed,2018,115247.7,42175.0
+Agusan del Sur,Rainfed,2019,103113.04,39139.0
+Agusan del Sur,Rainfed,2020,119103.44,42290.0
+Agusan del Sur,Rainfed,2021,120656.35,42037.0
+Agusan del Sur,Rainfed,2022,151365.41,47893.0
+Agusan del Sur,Rainfed,2023,139115.87,43701.0
+Agusan del Sur,Rainfed,2024,145614.2,45334.0
+Agusan del Sur,Rainfed,2025,147990.88,45760.0
+Aklan,Irrigated,2016,57935.0,16276.0
+Aklan,Irrigated,2017,71591.0,20080.0
+Aklan,Irrigated,2018,62205.3,18609.0
+Aklan,Irrigated,2019,51411.78,16037.0
+Aklan,Irrigated,2020,69009.61,19588.0
+Aklan,Irrigated,2021,59082.25,17306.0
+Aklan,Irrigated,2022,63292.57,19623.95
+Aklan,Irrigated,2023,50760.5,17874.0
+Aklan,Irrigated,2024,46855.0,15096.0
+Aklan,Irrigated,2025,43838.0,15668.0
+Aklan,Rainfed,2016,43536.0,16520.0
+Aklan,Rainfed,2017,50206.0,18752.0
+Aklan,Rainfed,2018,44402.5,17829.0
+Aklan,Rainfed,2019,42750.8,17743.0
+Aklan,Rainfed,2020,53297.58,18815.0
+Aklan,Rainfed,2021,47464.86,17141.0
+Aklan,Rainfed,2022,48288.04,18782.49
+Aklan,Rainfed,2023,34178.48,16830.0
+Aklan,Rainfed,2024,31362.47,12738.0
+Aklan,Rainfed,2025,29541.4,13386.0
+Albay,Irrigated,2016,170595.0,41677.0
+Albay,Irrigated,2017,175189.0,43788.0
+Albay,Irrigated,2018,177658.66,42582.0
+Albay,Irrigated,2019,168768.51,43506.65
+Albay,Irrigated,2020,186439.7,43920.0
+Albay,Irrigated,2021,190727.0,43344.0
+Albay,Irrigated,2022,193457.0,43889.0
+Albay,Irrigated,2023,196126.35,43740.0
+Albay,Irrigated,2024,174048.8,43928.0
+Albay,Irrigated,2025,177262.61,42637.05
+Albay,Rainfed,2016,31216.0,10418.0
+Albay,Rainfed,2017,29635.0,10396.0
+Albay,Rainfed,2018,28360.8,11007.0
+Albay,Rainfed,2019,19244.28,9880.0
+Albay,Rainfed,2020,29567.25,9973.0
+Albay,Rainfed,2021,33806.0,10289.0
+Albay,Rainfed,2022,32773.8,10129.0
+Albay,Rainfed,2023,36522.9,10239.0
+Albay,Rainfed,2024,29997.4,9543.0
+Albay,Rainfed,2025,33692.2,9845.0
+Antique,Irrigated,2016,174426.0,44423.0
+Antique,Irrigated,2017,182215.0,45519.0
+Antique,Irrigated,2018,191613.0,47857.0
+Antique,Irrigated,2019,195654.5,48754.0
+Antique,Irrigated,2020,145642.0,35093.0
+Antique,Irrigated,2021,180991.0,44593.0
+Antique,Irrigated,2022,182680.97,44973.0
+Antique,Irrigated,2023,160721.77,38521.0
+Antique,Irrigated,2024,124679.56,33063.0
+Antique,Irrigated,2025,142285.98,38763.0
+Antique,Rainfed,2016,100503.0,32623.0
+Antique,Rainfed,2017,110883.0,34786.0
+Antique,Rainfed,2018,115845.0,35414.0
+Antique,Rainfed,2019,117053.07,34909.0
+Antique,Rainfed,2020,119889.0,35999.94
+Antique,Rainfed,2021,121755.0,38015.0
+Antique,Rainfed,2022,130380.76,39452.0
+Antique,Rainfed,2023,88097.88,28744.0
+Antique,Rainfed,2024,65320.35,22183.0
+Antique,Rainfed,2025,58047.61,19710.0
+Apayao,Irrigated,2016,68741.0,15968.0
+Apayao,Irrigated,2017,81192.0,16877.0
+Apayao,Irrigated,2018,62937.86,15933.0
+Apayao,Irrigated,2019,69004.4,17522.0
+Apayao,Irrigated,2020,75738.54,17805.46
+Apayao,Irrigated,2021,64076.28,17137.0
+Apayao,Irrigated,2022,57858.11,17110.03
+Apayao,Irrigated,2023,61745.47,17059.31
+Apayao,Irrigated,2024,52014.42,13606.94
+Apayao,Irrigated,2025,41739.54,11182.0
+Apayao,Rainfed,2016,17689.0,8982.0
+Apayao,Rainfed,2017,22143.0,9368.0
+Apayao,Rainfed,2018,13408.0,7379.0
+Apayao,Rainfed,2019,17814.18,6876.0
+Apayao,Rainfed,2020,21131.22,8206.0
+Apayao,Rainfed,2021,18392.64,7892.2
+Apayao,Rainfed,2022,16521.75,6274.82
+Apayao,Rainfed,2023,13984.81,5746.69
+Apayao,Rainfed,2024,17779.64,7265.84
+Apayao,Rainfed,2025,21372.87,7281.96
+Aurora,Irrigated,2016,72993.0,20273.0
+Aurora,Irrigated,2017,93680.0,22157.0
+Aurora,Irrigated,2018,98933.0,24834.0
+Aurora,Irrigated,2019,99412.89,25162.0
+Aurora,Irrigated,2020,86435.0,22106.12
+Aurora,Irrigated,2021,110260.0,24775.0
+Aurora,Irrigated,2022,101636.0,22922.0
+Aurora,Irrigated,2023,96764.12,21821.7
+Aurora,Irrigated,2024,81594.1,19584.95
+Aurora,Irrigated,2025,81181.11,19628.0
+Aurora,Rainfed,2016,4047.0,1286.0
+Aurora,Rainfed,2017,6499.0,1682.0
+Aurora,Rainfed,2018,5754.0,1622.0
+Aurora,Rainfed,2019,3989.12,1056.0
+Aurora,Rainfed,2020,3994.0,1092.0
+Aurora,Rainfed,2021,5108.0,1297.0
+Aurora,Rainfed,2022,4574.0,1142.0
+Aurora,Rainfed,2023,3538.0,976.0
+Aurora,Rainfed,2024,2031.06,638.44
+Aurora,Rainfed,2025,1226.04,369.0
+Bacolod City,Irrigated,2016,,
+Bacolod City,Irrigated,2017,,
+Bacolod City,Irrigated,2018,,
+Bacolod City,Irrigated,2019,,
+Bacolod City,Irrigated,2020,,
+Bacolod City,Irrigated,2021,,
+Bacolod City,Irrigated,2022,,
+Bacolod City,Irrigated,2023,,
+Bacolod City,Irrigated,2024,,
+Bacolod City,Irrigated,2025,,
+Bacolod City,Rainfed,2016,,
+Bacolod City,Rainfed,2017,,
+Bacolod City,Rainfed,2018,,
+Bacolod City,Rainfed,2019,,
+Bacolod City,Rainfed,2020,,
+Bacolod City,Rainfed,2021,,
+Bacolod City,Rainfed,2022,,
+Bacolod City,Rainfed,2023,,
+Bacolod City,Rainfed,2024,,
+Bacolod City,Rainfed,2025,,
+Basilan,Irrigated,2016,2002.4,948.0
+Basilan,Irrigated,2017,1446.0,596.0
+Basilan,Irrigated,2018,1739.2,769.0
+Basilan,Irrigated,2019,945.5,460.0
+Basilan,Irrigated,2020,220.18,98.0
+Basilan,Irrigated,2021,426.0,163.38
+Basilan,Irrigated,2022,661.41,253.93
+Basilan,Irrigated,2023,584.0,235.0
+Basilan,Irrigated,2024,595.0,240.0
+Basilan,Irrigated,2025,775.6,260.5
+Basilan,Rainfed,2016,154.0,122.0
+Basilan,Rainfed,2017,243.0,159.0
+Basilan,Rainfed,2018,291.86,230.0
+Basilan,Rainfed,2019,165.91,105.0
+Basilan,Rainfed,2020,53.32,39.0
+Basilan,Rainfed,2021,58.48,54.67
+Basilan,Rainfed,2022,66.04,39.0
+Basilan,Rainfed,2023,119.0,77.0
+Basilan,Rainfed,2024,144.05,68.4
+Basilan,Rainfed,2025,265.0,105.0
+Bataan,Irrigated,2016,121095.0,29921.0
+Bataan,Irrigated,2017,134787.0,29661.82
+Bataan,Irrigated,2018,129062.24,30012.0
+Bataan,Irrigated,2019,115584.88,28107.45
+Bataan,Irrigated,2020,124065.0,27931.07
+Bataan,Irrigated,2021,116003.05,26610.97
+Bataan,Irrigated,2022,114451.46,26715.69
+Bataan,Irrigated,2023,108184.07,25662.63
+Bataan,Irrigated,2024,106129.43,25043.06
+Bataan,Irrigated,2025,105191.85,25672.68
+Bataan,Rainfed,2016,1298.0,470.0
+Bataan,Rainfed,2017,1482.0,413.0
+Bataan,Rainfed,2018,1428.0,400.0
+Bataan,Rainfed,2019,1379.0,371.0
+Bataan,Rainfed,2020,1078.0,333.0
+Bataan,Rainfed,2021,1140.0,352.0
+Bataan,Rainfed,2022,951.0,319.0
+Bataan,Rainfed,2023,1011.23,317.0
+Bataan,Rainfed,2024,981.92,323.0
+Bataan,Rainfed,2025,0.0,0.0
+Batanes,Irrigated,2016,1.1,0.45
+Batanes,Irrigated,2017,0.0,0.0
+Batanes,Irrigated,2018,0.0,0.0
+Batanes,Irrigated,2019,0.0,0.0
+Batanes,Irrigated,2020,0.0,0.0
+Batanes,Irrigated,2021,0.0,0.0
+Batanes,Irrigated,2022,0.0,0.0
+Batanes,Irrigated,2023,0.0,0.0
+Batanes,Irrigated,2024,0.0,0.0
+Batanes,Irrigated,2025,0.0,0.0
+Batanes,Rainfed,2016,11.94,22.64
+Batanes,Rainfed,2017,73.51,70.95
+Batanes,Rainfed,2018,70.42,64.78
+Batanes,Rainfed,2019,74.57,72.0
+Batanes,Rainfed,2020,84.0,79.0
+Batanes,Rainfed,2021,20.31,49.35
+Batanes,Rainfed,2022,61.42,57.0
+Batanes,Rainfed,2023,80.27,60.2
+Batanes,Rainfed,2024,51.5,51.45
+Batanes,Rainfed,2025,110.58,79.75
+Batangas,Irrigated,2016,30072.0,9360.0
+Batangas,Irrigated,2017,30524.0,8114.0
+Batangas,Irrigated,2018,32390.31,8193.0
+Batangas,Irrigated,2019,32780.12,8178.56
+Batangas,Irrigated,2020,24435.0,7792.03
+Batangas,Irrigated,2021,26724.84,7947.35
+Batangas,Irrigated,2022,27369.61,8330.7
+Batangas,Irrigated,2023,32418.66,9461.38
+Batangas,Irrigated,2024,17188.99,5631.16
+Batangas,Irrigated,2025,20716.0,6153.0
+Batangas,Rainfed,2016,9725.0,4401.0
+Batangas,Rainfed,2017,11722.0,5082.0
+Batangas,Rainfed,2018,14919.48,5234.0
+Batangas,Rainfed,2019,12202.5,6074.0
+Batangas,Rainfed,2020,8566.5,4989.12
+Batangas,Rainfed,2021,8629.2,4767.0
+Batangas,Rainfed,2022,7502.33,3621.59
+Batangas,Rainfed,2023,5608.15,2121.0
+Batangas,Rainfed,2024,4839.9,2165.65
+Batangas,Rainfed,2025,5970.5,2224.0
+Benguet,Irrigated,2016,15588.0,5276.0
+Benguet,Irrigated,2017,17816.0,5755.0
+Benguet,Irrigated,2018,17589.68,5877.0
+Benguet,Irrigated,2019,18077.93,5903.0
+Benguet,Irrigated,2020,18978.29,5903.0
+Benguet,Irrigated,2021,20861.0,5903.0
+Benguet,Irrigated,2022,20745.77,5903.32
+Benguet,Irrigated,2023,19123.15,5897.18
+Benguet,Irrigated,2024,16249.6,5897.36
+Benguet,Irrigated,2025,16997.25,5897.0
+Benguet,Rainfed,2016,2557.0,1288.0
+Benguet,Rainfed,2017,2460.0,1221.0
+Benguet,Rainfed,2018,2328.0,1221.0
+Benguet,Rainfed,2019,2370.0,1221.0
+Benguet,Rainfed,2020,2729.0,1221.0
+Benguet,Rainfed,2021,2806.0,939.0
+Benguet,Rainfed,2022,2665.0,939.0
+Benguet,Rainfed,2023,2401.0,920.0
+Benguet,Rainfed,2024,2154.3,844.0
+Benguet,Rainfed,2025,2163.0,843.0
+Biliran,Irrigated,2016,67704.36,14679.0
+Biliran,Irrigated,2017,65160.0,14359.0
+Biliran,Irrigated,2018,55728.0,12383.0
+Biliran,Irrigated,2019,53690.0,12291.0
+Biliran,Irrigated,2020,53609.0,12303.0
+Biliran,Irrigated,2021,53222.5,12292.0
+Biliran,Irrigated,2022,52579.26,12169.0
+Biliran,Irrigated,2023,51706.0,12163.0
+Biliran,Irrigated,2024,51426.0,12127.0
+Biliran,Irrigated,2025,47562.0,11629.0
+Biliran,Rainfed,2016,177.0,90.0
+Biliran,Rainfed,2017,51.0,24.0
+Biliran,Rainfed,2018,0.0,0.0
+Biliran,Rainfed,2019,0.0,0.0
+Biliran,Rainfed,2020,0.0,0.0
+Biliran,Rainfed,2021,0.0,0.0
+Biliran,Rainfed,2022,0.0,0.0
+Biliran,Rainfed,2023,4.02,6.0
+Biliran,Rainfed,2024,0.0,0.0
+Biliran,Rainfed,2025,0.0,0.0
+Bohol,Irrigated,2016,104476.0,31429.0
+Bohol,Irrigated,2017,143303.0,38613.0
+Bohol,Irrigated,2018,139470.0,39346.0
+Bohol,Irrigated,2019,98137.0,32426.0
+Bohol,Irrigated,2020,122071.7,38243.0
+Bohol,Irrigated,2021,132849.0,39506.0
+Bohol,Irrigated,2022,110438.85,36380.0
+Bohol,Irrigated,2023,136425.87,41625.0
+Bohol,Irrigated,2024,146271.44,41738.0
+Bohol,Irrigated,2025,163832.27,45834.0
+Bohol,Rainfed,2016,56527.0,23977.0
+Bohol,Rainfed,2017,95425.0,33976.0
+Bohol,Rainfed,2018,86078.0,30771.0
+Bohol,Rainfed,2019,55268.0,24974.0
+Bohol,Rainfed,2020,66761.08,26766.0
+Bohol,Rainfed,2021,77735.0,28401.0
+Bohol,Rainfed,2022,59648.0,25864.0
+Bohol,Rainfed,2023,76292.74,28653.0
+Bohol,Rainfed,2024,88530.34,30892.0
+Bohol,Rainfed,2025,72055.02,26192.49
+Bukidnon,Irrigated,2016,389385.0,83833.0
+Bukidnon,Irrigated,2017,410606.0,84917.0
+Bukidnon,Irrigated,2018,420906.85,85034.0
+Bukidnon,Irrigated,2019,419246.0,85001.0
+Bukidnon,Irrigated,2020,426455.89,85985.0
+Bukidnon,Irrigated,2021,440963.53,86026.0
+Bukidnon,Irrigated,2022,448171.2,90491.32
+Bukidnon,Irrigated,2023,450130.58,88948.0
+Bukidnon,Irrigated,2024,441062.33,88556.0
+Bukidnon,Irrigated,2025,448882.78,88984.3
+Bukidnon,Rainfed,2016,35731.0,10195.0
+Bukidnon,Rainfed,2017,46496.0,13185.0
+Bukidnon,Rainfed,2018,49266.83,13465.0
+Bukidnon,Rainfed,2019,50222.05,13523.5
+Bukidnon,Rainfed,2020,58241.64,14820.0
+Bukidnon,Rainfed,2021,58551.86,14820.0
+Bukidnon,Rainfed,2022,64242.81,15471.0
+Bukidnon,Rainfed,2023,67440.78,15890.0
+Bukidnon,Rainfed,2024,72974.21,17486.0
+Bukidnon,Rainfed,2025,72024.58,17454.3
+Bulacan,Irrigated,2016,311737.0,68566.0
+Bulacan,Irrigated,2017,313224.0,67904.0
+Bulacan,Irrigated,2018,308404.0,68675.0
+Bulacan,Irrigated,2019,311062.6,64890.0
+Bulacan,Irrigated,2020,306751.77,68236.78
+Bulacan,Irrigated,2021,326677.64,72188.0
+Bulacan,Irrigated,2022,363362.65,80590.0
+Bulacan,Irrigated,2023,340854.32,74769.08
+Bulacan,Irrigated,2024,295751.0,66699.0
+Bulacan,Irrigated,2025,323853.0,71800.24
+Bulacan,Rainfed,2016,48500.0,12160.0
+Bulacan,Rainfed,2017,64864.0,14897.0
+Bulacan,Rainfed,2018,57285.0,13859.0
+Bulacan,Rainfed,2019,57595.55,13100.0
+Bulacan,Rainfed,2020,54502.05,13150.0
+Bulacan,Rainfed,2021,61021.4,14897.0
+Bulacan,Rainfed,2022,39052.87,9188.0
+Bulacan,Rainfed,2023,33798.0,8186.51
+Bulacan,Rainfed,2024,34907.0,8138.12
+Bulacan,Rainfed,2025,32423.0,7603.0
+Butuan City,Irrigated,2016,,
+Butuan City,Irrigated,2017,,
+Butuan City,Irrigated,2018,,
+Butuan City,Irrigated,2019,,
+Butuan City,Irrigated,2020,,
+Butuan City,Irrigated,2021,,
+Butuan City,Irrigated,2022,,
+Butuan City,Irrigated,2023,,
+Butuan City,Irrigated,2024,,
+Butuan City,Irrigated,2025,,
+Butuan City,Rainfed,2016,,
+Butuan City,Rainfed,2017,,
+Butuan City,Rainfed,2018,,
+Butuan City,Rainfed,2019,,
+Butuan City,Rainfed,2020,,
+Butuan City,Rainfed,2021,,
+Butuan City,Rainfed,2022,,
+Butuan City,Rainfed,2023,,
+Butuan City,Rainfed,2024,,
+Butuan City,Rainfed,2025,,
+Cagayan,Irrigated,2016,676619.0,158567.0
+Cagayan,Irrigated,2017,856840.0,176058.0
+Cagayan,Irrigated,2018,690568.0,152581.0
+Cagayan,Irrigated,2019,794319.0,173083.0
+Cagayan,Irrigated,2020,789781.0,179823.0
+Cagayan,Irrigated,2021,897380.0,187462.0
+Cagayan,Irrigated,2022,909003.0,192649.0
+Cagayan,Irrigated,2023,944681.0,194925.0
+Cagayan,Irrigated,2024,888425.0,189483.0
+Cagayan,Irrigated,2025,917540.0,185593.0
+Cagayan,Rainfed,2016,87684.0,36196.0
+Cagayan,Rainfed,2017,149280.0,46813.0
+Cagayan,Rainfed,2018,142373.0,43587.0
+Cagayan,Rainfed,2019,111274.87,37701.0
+Cagayan,Rainfed,2020,131982.0,41290.0
+Cagayan,Rainfed,2021,154241.0,44100.0
+Cagayan,Rainfed,2022,159495.28,46276.0
+Cagayan,Rainfed,2023,182460.5,50408.0
+Cagayan,Rainfed,2024,174978.0,49749.0
+Cagayan,Rainfed,2025,173108.2,48332.0
+Camarines Norte,Irrigated,2016,60298.0,15024.0
+Camarines Norte,Irrigated,2017,69631.0,16372.0
+Camarines Norte,Irrigated,2018,72594.4,15529.0
+Camarines Norte,Irrigated,2019,63315.24,14123.0
+Camarines Norte,Irrigated,2020,70972.22,14773.0
+Camarines Norte,Irrigated,2021,79206.88,15452.0
+Camarines Norte,Irrigated,2022,73657.05,15411.0
+Camarines Norte,Irrigated,2023,71828.77,15163.0
+Camarines Norte,Irrigated,2024,58883.1,13428.86
+Camarines Norte,Irrigated,2025,61204.01,13533.54
+Camarines Norte,Rainfed,2016,29611.0,8843.0
+Camarines Norte,Rainfed,2017,37468.0,10281.0
+Camarines Norte,Rainfed,2018,38255.58,9915.0
+Camarines Norte,Rainfed,2019,30142.68,8310.0
+Camarines Norte,Rainfed,2020,37539.85,9820.0
+Camarines Norte,Rainfed,2021,37085.75,8381.0
+Camarines Norte,Rainfed,2022,36135.38,8554.0
+Camarines Norte,Rainfed,2023,36561.35,8910.0
+Camarines Norte,Rainfed,2024,27018.56,6937.85
+Camarines Norte,Rainfed,2025,29116.76,7414.97
+Camarines Sur,Irrigated,2016,521988.0,136486.0
+Camarines Sur,Irrigated,2017,539115.0,138713.0
+Camarines Sur,Irrigated,2018,546469.0,136249.0
+Camarines Sur,Irrigated,2019,488526.0,131880.0
+Camarines Sur,Irrigated,2020,483608.0,123556.0
+Camarines Sur,Irrigated,2021,536442.0,131044.0
+Camarines Sur,Irrigated,2022,514860.0,130123.0
+Camarines Sur,Irrigated,2023,503853.0,129858.0
+Camarines Sur,Irrigated,2024,493475.0,131724.0
+Camarines Sur,Irrigated,2025,495077.0,132280.0
+Camarines Sur,Rainfed,2016,144425.0,44097.0
+Camarines Sur,Rainfed,2017,144270.0,44118.0
+Camarines Sur,Rainfed,2018,143253.0,42851.0
+Camarines Sur,Rainfed,2019,124461.0,42540.0
+Camarines Sur,Rainfed,2020,166798.0,49468.0
+Camarines Sur,Rainfed,2021,146761.0,42164.0
+Camarines Sur,Rainfed,2022,150570.0,45849.0
+Camarines Sur,Rainfed,2023,139548.0,42959.0
+Camarines Sur,Rainfed,2024,134607.0,43072.0
+Camarines Sur,Rainfed,2025,135593.0,42969.0
+Camiguin,Irrigated,2016,2157.0,541.0
+Camiguin,Irrigated,2017,1986.0,592.0
+Camiguin,Irrigated,2018,2338.6,579.0
+Camiguin,Irrigated,2019,2037.97,503.0
+Camiguin,Irrigated,2020,2133.16,563.0
+Camiguin,Irrigated,2021,2085.6,578.0
+Camiguin,Irrigated,2022,2168.09,596.75
+Camiguin,Irrigated,2023,2423.54,641.0
+Camiguin,Irrigated,2024,2058.87,541.0
+Camiguin,Irrigated,2025,2186.14,547.0
+Camiguin,Rainfed,2016,1.0,1.0
+Camiguin,Rainfed,2017,0.0,0.0
+Camiguin,Rainfed,2018,0.0,0.0
+Camiguin,Rainfed,2019,0.0,0.0
+Camiguin,Rainfed,2020,0.0,0.0
+Camiguin,Rainfed,2021,0.0,0.0
+Camiguin,Rainfed,2022,0.0,0.0
+Camiguin,Rainfed,2023,0.0,0.0
+Camiguin,Rainfed,2024,0.75,0.5
+Camiguin,Rainfed,2025,0.0,0.0
+Capiz,Irrigated,2016,98944.0,29925.0
+Capiz,Irrigated,2017,114004.0,31017.0
+Capiz,Irrigated,2018,108263.0,31933.0
+Capiz,Irrigated,2019,96806.0,28331.0
+Capiz,Irrigated,2020,115347.08,30636.0
+Capiz,Irrigated,2021,117104.16,31924.0
+Capiz,Irrigated,2022,103998.66,28892.0
+Capiz,Irrigated,2023,91750.82,26394.0
+Capiz,Irrigated,2024,91063.58,25660.0
+Capiz,Irrigated,2025,94921.38,25650.0
+Capiz,Rainfed,2016,175956.0,62585.0
+Capiz,Rainfed,2017,234473.0,73439.0
+Capiz,Rainfed,2018,238866.0,82715.0
+Capiz,Rainfed,2019,204962.0,68836.0
+Capiz,Rainfed,2020,247925.61,78474.0
+Capiz,Rainfed,2021,266705.4,88129.0
+Capiz,Rainfed,2022,250851.0,83391.0
+Capiz,Rainfed,2023,231529.76,78769.0
+Capiz,Rainfed,2024,219832.29,72574.0
+Capiz,Rainfed,2025,226752.55,73157.3
+Catanduanes,Irrigated,2016,19938.0,6011.0
+Catanduanes,Irrigated,2017,19519.0,5635.0
+Catanduanes,Irrigated,2018,22159.46,5758.0
+Catanduanes,Irrigated,2019,14347.71,4677.6
+Catanduanes,Irrigated,2020,13969.55,3894.46
+Catanduanes,Irrigated,2021,13089.49,4188.32
+Catanduanes,Irrigated,2022,12804.97,3931.33
+Catanduanes,Irrigated,2023,8227.67,3171.71
+Catanduanes,Irrigated,2024,8653.2,2549.86
+Catanduanes,Irrigated,2025,11668.5,3078.56
+Catanduanes,Rainfed,2016,14127.0,5624.0
+Catanduanes,Rainfed,2017,18270.0,6714.0
+Catanduanes,Rainfed,2018,17785.42,6375.0
+Catanduanes,Rainfed,2019,12982.97,5267.0
+Catanduanes,Rainfed,2020,13049.54,5020.53
+Catanduanes,Rainfed,2021,10286.93,4217.24
+Catanduanes,Rainfed,2022,12004.49,4133.68
+Catanduanes,Rainfed,2023,9565.6,4099.07
+Catanduanes,Rainfed,2024,12251.32,3844.49
+Catanduanes,Rainfed,2025,13933.69,3948.05
+Cavite,Irrigated,2016,34301.0,9922.0
+Cavite,Irrigated,2017,33343.0,9345.0
+Cavite,Irrigated,2018,35465.28,9667.0
+Cavite,Irrigated,2019,28500.76,7457.0
+Cavite,Irrigated,2020,23415.6,6730.13
+Cavite,Irrigated,2021,27089.66,7171.97
+Cavite,Irrigated,2022,22744.58,5957.41
+Cavite,Irrigated,2023,20668.09,5300.64
+Cavite,Irrigated,2024,15205.98,4354.45
+Cavite,Irrigated,2025,18818.75,4926.82
+Cavite,Rainfed,2016,1345.0,650.0
+Cavite,Rainfed,2017,1389.0,650.0
+Cavite,Rainfed,2018,1573.44,651.0
+Cavite,Rainfed,2019,1493.85,648.0
+Cavite,Rainfed,2020,1211.0,650.0
+Cavite,Rainfed,2021,739.0,342.9
+Cavite,Rainfed,2022,469.2,228.0
+Cavite,Rainfed,2023,303.51,149.7
+Cavite,Rainfed,2024,256.06,134.98
+Cavite,Rainfed,2025,348.03,182.0
+Cebu,Irrigated,2016,13135.0,4016.0
+Cebu,Irrigated,2017,13786.0,4047.0
+Cebu,Irrigated,2018,12880.0,3859.0
+Cebu,Irrigated,2019,10739.0,3518.0
+Cebu,Irrigated,2020,10541.0,3327.0
+Cebu,Irrigated,2021,11222.0,3421.0
+Cebu,Irrigated,2022,10632.76,3596.39
+Cebu,Irrigated,2023,10684.0,3623.0
+Cebu,Irrigated,2024,8809.32,3153.75
+Cebu,Irrigated,2025,11146.7,3528.59
+Cebu,Rainfed,2016,411.0,192.0
+Cebu,Rainfed,2017,728.0,331.0
+Cebu,Rainfed,2018,1018.0,405.0
+Cebu,Rainfed,2019,670.0,304.0
+Cebu,Rainfed,2020,665.0,304.0
+Cebu,Rainfed,2021,977.0,348.0
+Cebu,Rainfed,2022,1265.54,471.93
+Cebu,Rainfed,2023,1362.18,519.0
+Cebu,Rainfed,2024,1137.36,464.25
+Cebu,Rainfed,2025,1569.99,562.85
+City of Davao,Irrigated,2016,11074.0,2551.0
+City of Davao,Irrigated,2017,11026.0,2507.0
+City of Davao,Irrigated,2018,11325.0,2530.0
+City of Davao,Irrigated,2019,10336.55,2395.0
+City of Davao,Irrigated,2020,10866.85,2490.0
+City of Davao,Irrigated,2021,0.0,0.0
+City of Davao,Irrigated,2022,0.0,0.0
+City of Davao,Irrigated,2023,0.0,0.0
+City of Davao,Irrigated,2024,0.0,0.0
+City of Davao,Irrigated,2025,9870.9,1798.0
+City of Davao,Rainfed,2016,2520.0,1233.0
+City of Davao,Rainfed,2017,3363.0,1657.0
+City of Davao,Rainfed,2018,4067.0,1872.0
+City of Davao,Rainfed,2019,3293.66,1530.0
+City of Davao,Rainfed,2020,3784.48,1645.0
+City of Davao,Rainfed,2021,0.0,0.0
+City of Davao,Rainfed,2022,0.0,0.0
+City of Davao,Rainfed,2023,0.0,0.0
+City of Davao,Rainfed,2024,0.0,0.0
+City of Davao,Rainfed,2025,3291.92,1005.99
+Cotabato (North Cotabato),Irrigated,2016,348735.0,83517.0
+Cotabato (North Cotabato),Irrigated,2017,402130.0,93011.0
+Cotabato (North Cotabato),Irrigated,2018,419615.0,93620.0
+Cotabato (North Cotabato),Irrigated,2019,385328.0,93054.0
+Cotabato (North Cotabato),Irrigated,2020,425231.0,94531.0
+Cotabato (North Cotabato),Irrigated,2021,403385.0,96778.0
+Cotabato (North Cotabato),Irrigated,2022,417282.0,98219.0
+Cotabato (North Cotabato),Irrigated,2023,398842.0,96188.0
+Cotabato (North Cotabato),Irrigated,2024,386514.0,93600.0
+Cotabato (North Cotabato),Irrigated,2025,383604.0,94428.0
+Cotabato (North Cotabato),Rainfed,2016,85222.0,28881.0
+Cotabato (North Cotabato),Rainfed,2017,98108.0,32857.0
+Cotabato (North Cotabato),Rainfed,2018,104344.0,33510.0
+Cotabato (North Cotabato),Rainfed,2019,82409.0,30493.0
+Cotabato (North Cotabato),Rainfed,2020,96533.28,33561.0
+Cotabato (North Cotabato),Rainfed,2021,97588.0,34060.0
+Cotabato (North Cotabato),Rainfed,2022,93691.18,33852.0
+Cotabato (North Cotabato),Rainfed,2023,100050.0,33095.0
+Cotabato (North Cotabato),Rainfed,2024,97353.0,32686.0
+Cotabato (North Cotabato),Rainfed,2025,90580.0,32360.0
+Davao Occidental,Irrigated,2016,0.0,0.0
+Davao Occidental,Irrigated,2017,0.0,0.0
+Davao Occidental,Irrigated,2018,0.0,0.0
+Davao Occidental,Irrigated,2019,1252.09,277.0
+Davao Occidental,Irrigated,2020,1444.52,315.7
+Davao Occidental,Irrigated,2021,1822.13,384.98
+Davao Occidental,Irrigated,2022,1862.88,419.19
+Davao Occidental,Irrigated,2023,1891.06,431.39
+Davao Occidental,Irrigated,2024,2037.55,458.0
+Davao Occidental,Irrigated,2025,1991.44,461.13
+Davao Occidental,Rainfed,2016,0.0,0.0
+Davao Occidental,Rainfed,2017,0.0,0.0
+Davao Occidental,Rainfed,2018,0.0,0.0
+Davao Occidental,Rainfed,2019,508.4,341.0
+Davao Occidental,Rainfed,2020,920.76,377.0
+Davao Occidental,Rainfed,2021,618.26,462.0
+Davao Occidental,Rainfed,2022,516.72,397.5
+Davao Occidental,Rainfed,2023,502.11,391.78
+Davao Occidental,Rainfed,2024,423.36,372.0
+Davao Occidental,Rainfed,2025,389.18,347.0
+Davao Oriental,Irrigated,2016,59460.0,12158.0
+Davao Oriental,Irrigated,2017,56177.0,12147.0
+Davao Oriental,Irrigated,2018,59942.0,12298.0
+Davao Oriental,Irrigated,2019,60315.23,12737.0
+Davao Oriental,Irrigated,2020,60782.76,12297.0
+Davao Oriental,Irrigated,2021,61263.11,12372.0
+Davao Oriental,Irrigated,2022,61153.64,12292.0
+Davao Oriental,Irrigated,2023,61090.03,12304.0
+Davao Oriental,Irrigated,2024,61375.96,12346.0
+Davao Oriental,Irrigated,2025,61140.91,12281.0
+Davao Oriental,Rainfed,2016,9692.0,3207.0
+Davao Oriental,Rainfed,2017,11455.0,4083.0
+Davao Oriental,Rainfed,2018,11264.0,3644.0
+Davao Oriental,Rainfed,2019,11131.15,3826.0
+Davao Oriental,Rainfed,2020,10583.95,3327.0
+Davao Oriental,Rainfed,2021,10769.32,3498.0
+Davao Oriental,Rainfed,2022,10878.92,3439.0
+Davao Oriental,Rainfed,2023,11400.77,3496.0
+Davao Oriental,Rainfed,2024,11549.2,3532.0
+Davao Oriental,Rainfed,2025,11469.37,3494.0
+Davao de Oro (Compostela Valley),Irrigated,2016,90961.0,21423.0
+Davao de Oro (Compostela Valley),Irrigated,2017,84305.0,20836.0
+Davao de Oro (Compostela Valley),Irrigated,2018,103839.6,22714.0
+Davao de Oro (Compostela Valley),Irrigated,2019,98893.08,23076.0
+Davao de Oro (Compostela Valley),Irrigated,2020,104694.19,23650.0
+Davao de Oro (Compostela Valley),Irrigated,2021,117055.0,25682.0
+Davao de Oro (Compostela Valley),Irrigated,2022,113967.0,26042.0
+Davao de Oro (Compostela Valley),Irrigated,2023,120524.0,26404.0
+Davao de Oro (Compostela Valley),Irrigated,2024,116108.0,26636.08
+Davao de Oro (Compostela Valley),Irrigated,2025,118753.0,25630.0
+Davao de Oro (Compostela Valley),Rainfed,2016,12813.0,3647.0
+Davao de Oro (Compostela Valley),Rainfed,2017,15832.0,4497.0
+Davao de Oro (Compostela Valley),Rainfed,2018,19272.02,5001.0
+Davao de Oro (Compostela Valley),Rainfed,2019,18667.0,4902.0
+Davao de Oro (Compostela Valley),Rainfed,2020,20239.1,5791.0
+Davao de Oro (Compostela Valley),Rainfed,2021,20422.0,5692.0
+Davao de Oro (Compostela Valley),Rainfed,2022,20455.62,5486.0
+Davao de Oro (Compostela Valley),Rainfed,2023,19289.55,5237.0
+Davao de Oro (Compostela Valley),Rainfed,2024,19351.0,5174.0
+Davao de Oro (Compostela Valley),Rainfed,2025,17935.44,4915.0
+Davao del Norte,Irrigated,2016,103823.0,24813.0
+Davao del Norte,Irrigated,2017,116086.0,25858.0
+Davao del Norte,Irrigated,2018,120566.48,26737.0
+Davao del Norte,Irrigated,2019,118135.0,26624.0
+Davao del Norte,Irrigated,2020,120853.0,26502.0
+Davao del Norte,Irrigated,2021,123466.72,27868.6
+Davao del Norte,Irrigated,2022,126989.72,29375.0
+Davao del Norte,Irrigated,2023,131075.46,29326.67
+Davao del Norte,Irrigated,2024,128795.41,30139.83
+Davao del Norte,Irrigated,2025,136323.71,30853.78
+Davao del Norte,Rainfed,2016,6800.0,2082.0
+Davao del Norte,Rainfed,2017,8559.0,2517.0
+Davao del Norte,Rainfed,2018,9066.01,2551.0
+Davao del Norte,Rainfed,2019,9269.36,2617.0
+Davao del Norte,Rainfed,2020,8884.38,2569.0
+Davao del Norte,Rainfed,2021,11183.64,3104.0
+Davao del Norte,Rainfed,2022,11990.73,3376.0
+Davao del Norte,Rainfed,2023,12022.76,3304.5
+Davao del Norte,Rainfed,2024,15006.7,4091.9
+Davao del Norte,Rainfed,2025,16812.03,4113.53
+Davao del Sur,Irrigated,2016,120210.0,26118.0
+Davao del Sur,Irrigated,2017,125656.0,26002.0
+Davao del Sur,Irrigated,2018,147415.57,28043.0
+Davao del Sur,Irrigated,2019,118567.08,24814.0
+Davao del Sur,Irrigated,2020,123675.71,23928.0
+Davao del Sur,Irrigated,2021,134591.41,27483.0
+Davao del Sur,Irrigated,2022,138972.65,28325.0
+Davao del Sur,Irrigated,2023,141493.5,28616.0
+Davao del Sur,Irrigated,2024,150012.05,28469.36
+Davao del Sur,Irrigated,2025,144391.23,26269.99
+Davao del Sur,Rainfed,2016,595.0,557.0
+Davao del Sur,Rainfed,2017,1206.0,1027.0
+Davao del Sur,Rainfed,2018,1347.0,1160.0
+Davao del Sur,Rainfed,2019,0.0,0.0
+Davao del Sur,Rainfed,2020,34.0,27.0
+Davao del Sur,Rainfed,2021,3533.0,1467.0
+Davao del Sur,Rainfed,2022,3466.27,1421.0
+Davao del Sur,Rainfed,2023,3455.35,1323.0
+Davao del Sur,Rainfed,2024,3748.68,1333.84
+Davao del Sur,Rainfed,2025,1086.73,287.0
+Dinagat Islands,Irrigated,2016,4244.0,1983.0
+Dinagat Islands,Irrigated,2017,4954.0,2225.0
+Dinagat Islands,Irrigated,2018,5500.0,2370.0
+Dinagat Islands,Irrigated,2019,4003.3,1705.0
+Dinagat Islands,Irrigated,2020,4582.0,1880.0
+Dinagat Islands,Irrigated,2021,4208.35,1831.0
+Dinagat Islands,Irrigated,2022,4535.89,1954.61
+Dinagat Islands,Irrigated,2023,3921.71,1915.0
+Dinagat Islands,Irrigated,2024,4244.0,1662.0
+Dinagat Islands,Irrigated,2025,4652.02,1744.53
+Dinagat Islands,Rainfed,2016,1656.0,816.0
+Dinagat Islands,Rainfed,2017,2105.0,1006.0
+Dinagat Islands,Rainfed,2018,2353.9,1106.0
+Dinagat Islands,Rainfed,2019,2048.9,858.0
+Dinagat Islands,Rainfed,2020,2290.9,1003.0
+Dinagat Islands,Rainfed,2021,2184.77,1051.0
+Dinagat Islands,Rainfed,2022,2288.81,1114.77
+Dinagat Islands,Rainfed,2023,2406.28,1219.0
+Dinagat Islands,Rainfed,2024,2803.46,1190.0
+Dinagat Islands,Rainfed,2025,2920.6,1272.0
+Eastern Samar,Irrigated,2016,19409.0,5002.0
+Eastern Samar,Irrigated,2017,18848.0,4997.0
+Eastern Samar,Irrigated,2018,18054.0,4880.0
+Eastern Samar,Irrigated,2019,17979.0,4898.0
+Eastern Samar,Irrigated,2020,17161.3,4833.0
+Eastern Samar,Irrigated,2021,15806.08,4657.06
+Eastern Samar,Irrigated,2022,11907.69,3916.78
+Eastern Samar,Irrigated,2023,12967.29,3916.0
+Eastern Samar,Irrigated,2024,12173.38,3919.0
+Eastern Samar,Irrigated,2025,10757.35,3898.0
+Eastern Samar,Rainfed,2016,42493.0,16428.0
+Eastern Samar,Rainfed,2017,40906.0,17590.0
+Eastern Samar,Rainfed,2018,41534.0,17616.0
+Eastern Samar,Rainfed,2019,39534.72,15952.58
+Eastern Samar,Rainfed,2020,33035.2,14091.0
+Eastern Samar,Rainfed,2021,37437.5,16129.22
+Eastern Samar,Rainfed,2022,43344.43,18677.84
+Eastern Samar,Rainfed,2023,41299.0,18658.0
+Eastern Samar,Rainfed,2024,44609.84,18642.04
+Eastern Samar,Rainfed,2025,46863.8,17867.0
+Guimaras,Irrigated,2016,9256.0,2808.0
+Guimaras,Irrigated,2017,12009.0,3507.0
+Guimaras,Irrigated,2018,11307.0,3317.0
+Guimaras,Irrigated,2019,12057.0,3584.0
+Guimaras,Irrigated,2020,16447.0,4593.0
+Guimaras,Irrigated,2021,15734.0,4282.0
+Guimaras,Irrigated,2022,16609.0,4632.88
+Guimaras,Irrigated,2023,16657.0,4622.0
+Guimaras,Irrigated,2024,15234.0,4407.0
+Guimaras,Irrigated,2025,15870.0,4509.0
+Guimaras,Rainfed,2016,33393.0,12569.0
+Guimaras,Rainfed,2017,43313.0,16357.0
+Guimaras,Rainfed,2018,34421.0,12876.0
+Guimaras,Rainfed,2019,35669.0,13758.0
+Guimaras,Rainfed,2020,48544.0,16817.0
+Guimaras,Rainfed,2021,45542.75,15451.0
+Guimaras,Rainfed,2022,48369.84,16894.94
+Guimaras,Rainfed,2023,37343.0,14608.0
+Guimaras,Rainfed,2024,37815.5,14410.0
+Guimaras,Rainfed,2025,36648.9,14804.0
+Ifugao,Irrigated,2016,59102.0,16393.0
+Ifugao,Irrigated,2017,60591.0,16388.0
+Ifugao,Irrigated,2018,58383.6,16382.0
+Ifugao,Irrigated,2019,52000.47,15582.0
+Ifugao,Irrigated,2020,47441.09,14899.82
+Ifugao,Irrigated,2021,39979.02,12236.33
+Ifugao,Irrigated,2022,30448.06,11246.65
+Ifugao,Irrigated,2023,31763.58,11346.87
+Ifugao,Irrigated,2024,26634.55,10489.41
+Ifugao,Irrigated,2025,29702.82,8748.5
+Ifugao,Rainfed,2016,1764.0,860.0
+Ifugao,Rainfed,2017,1796.0,860.0
+Ifugao,Rainfed,2018,1693.0,838.0
+Ifugao,Rainfed,2019,1939.35,517.0
+Ifugao,Rainfed,2020,1971.52,533.0
+Ifugao,Rainfed,2021,1923.44,502.0
+Ifugao,Rainfed,2022,2486.03,760.66
+Ifugao,Rainfed,2023,2438.13,761.0
+Ifugao,Rainfed,2024,1702.7,622.8
+Ifugao,Rainfed,2025,2406.55,831.0
+Ilocos Norte,Irrigated,2016,261892.0,54334.0
+Ilocos Norte,Irrigated,2017,279471.0,54801.0
+Ilocos Norte,Irrigated,2018,236377.0,54579.0
+Ilocos Norte,Irrigated,2019,279869.0,54594.0
+Ilocos Norte,Irrigated,2020,289865.85,54853.0
+Ilocos Norte,Irrigated,2021,286064.6,54616.0
+Ilocos Norte,Irrigated,2022,286685.5,54315.0
+Ilocos Norte,Irrigated,2023,289895.0,54854.51
+Ilocos Norte,Irrigated,2024,292835.5,54539.13
+Ilocos Norte,Irrigated,2025,299859.8,54812.0
+Ilocos Norte,Rainfed,2016,47596.0,11498.0
+Ilocos Norte,Rainfed,2017,50273.0,11497.0
+Ilocos Norte,Rainfed,2018,45185.0,11474.0
+Ilocos Norte,Rainfed,2019,49824.0,11408.66
+Ilocos Norte,Rainfed,2020,52129.0,11360.0
+Ilocos Norte,Rainfed,2021,51127.0,11203.0
+Ilocos Norte,Rainfed,2022,44063.5,9594.0
+Ilocos Norte,Rainfed,2023,48786.32,10214.0
+Ilocos Norte,Rainfed,2024,49053.0,10325.0
+Ilocos Norte,Rainfed,2025,49394.66,10257.0
+Ilocos Sur,Irrigated,2016,126051.0,27972.0
+Ilocos Sur,Irrigated,2017,143162.0,29516.0
+Ilocos Sur,Irrigated,2018,129919.0,30362.0
+Ilocos Sur,Irrigated,2019,159945.0,31512.68
+Ilocos Sur,Irrigated,2020,165566.0,32376.0
+Ilocos Sur,Irrigated,2021,161461.0,32155.0
+Ilocos Sur,Irrigated,2022,161888.83,31231.35
+Ilocos Sur,Irrigated,2023,162747.0,31114.0
+Ilocos Sur,Irrigated,2024,157265.0,30918.51
+Ilocos Sur,Irrigated,2025,150517.0,32147.0
+Ilocos Sur,Rainfed,2016,83668.0,19888.0
+Ilocos Sur,Rainfed,2017,87066.0,18827.0
+Ilocos Sur,Rainfed,2018,72073.0,18642.0
+Ilocos Sur,Rainfed,2019,88181.37,18642.0
+Ilocos Sur,Rainfed,2020,83605.0,18706.0
+Ilocos Sur,Rainfed,2021,83173.0,18331.0
+Ilocos Sur,Rainfed,2022,82525.0,18437.0
+Ilocos Sur,Rainfed,2023,83328.76,18208.0
+Ilocos Sur,Rainfed,2024,82021.0,18176.0
+Ilocos Sur,Rainfed,2025,77081.5,18292.0
+Iloilo,Irrigated,2016,336441.0,99572.0
+Iloilo,Irrigated,2017,397008.0,114263.0
+Iloilo,Irrigated,2018,385974.0,112810.0
+Iloilo,Irrigated,2019,345861.0,104996.0
+Iloilo,Irrigated,2020,415731.99,117786.0
+Iloilo,Irrigated,2021,416881.0,113871.0
+Iloilo,Irrigated,2022,414843.0,115745.0
+Iloilo,Irrigated,2023,455544.22,127928.0
+Iloilo,Irrigated,2024,335509.66,97356.0
+Iloilo,Irrigated,2025,393700.64,115620.0
+Iloilo,Rainfed,2016,413258.0,137258.0
+Iloilo,Rainfed,2017,540260.72,172287.0
+Iloilo,Rainfed,2018,553357.95,179301.0
+Iloilo,Rainfed,2019,491975.88,162847.0
+Iloilo,Rainfed,2020,578057.88,172712.0
+Iloilo,Rainfed,2021,602108.02,179205.0
+Iloilo,Rainfed,2022,601744.87,181976.0
+Iloilo,Rainfed,2023,610521.31,183378.0
+Iloilo,Rainfed,2024,495824.11,158066.0
+Iloilo,Rainfed,2025,444151.57,150489.0
+Isabela,Irrigated,2016,1165053.0,259444.0
+Isabela,Irrigated,2017,1223410.0,258309.0
+Isabela,Irrigated,2018,1124488.0,258909.0
+Isabela,Irrigated,2019,1310683.68,267100.0
+Isabela,Irrigated,2020,1309801.0,269960.0
+Isabela,Irrigated,2021,1366983.53,270670.0
+Isabela,Irrigated,2022,1395376.56,271501.0
+Isabela,Irrigated,2023,1407282.65,271024.02
+Isabela,Irrigated,2024,1389630.81,272418.21
+Isabela,Irrigated,2025,1434238.77,274374.6
+Isabela,Rainfed,2016,47672.0,18557.0
+Isabela,Rainfed,2017,62275.0,20982.0
+Isabela,Rainfed,2018,64096.0,22417.0
+Isabela,Rainfed,2019,58365.83,19474.0
+Isabela,Rainfed,2020,49754.64,16969.0
+Isabela,Rainfed,2021,58923.64,19024.0
+Isabela,Rainfed,2022,62373.64,19750.87
+Isabela,Rainfed,2023,71907.41,22419.83
+Isabela,Rainfed,2024,79279.19,24370.56
+Isabela,Rainfed,2025,77144.99,23310.07
+Kalinga,Irrigated,2016,133565.0,31244.0
+Kalinga,Irrigated,2017,167849.0,34011.0
+Kalinga,Irrigated,2018,153133.0,33515.0
+Kalinga,Irrigated,2019,153099.81,32656.0
+Kalinga,Irrigated,2020,104224.37,23570.0
+Kalinga,Irrigated,2021,118287.64,26477.81
+Kalinga,Irrigated,2022,110426.26,26454.49
+Kalinga,Irrigated,2023,109292.01,26384.0
+Kalinga,Irrigated,2024,97681.84,26491.0
+Kalinga,Irrigated,2025,133721.1,26726.0
+Kalinga,Rainfed,2016,4219.0,1815.0
+Kalinga,Rainfed,2017,5443.0,1902.0
+Kalinga,Rainfed,2018,3135.6,1547.0
+Kalinga,Rainfed,2019,5185.0,1923.0
+Kalinga,Rainfed,2020,4660.44,1915.0
+Kalinga,Rainfed,2021,4671.7,1920.0
+Kalinga,Rainfed,2022,4378.5,1902.0
+Kalinga,Rainfed,2023,3547.97,1892.0
+Kalinga,Rainfed,2024,3628.0,2024.0
+Kalinga,Rainfed,2025,4832.86,2026.0
+La Union,Irrigated,2016,115169.0,23988.0
+La Union,Irrigated,2017,120940.0,24462.0
+La Union,Irrigated,2018,103444.52,23629.39
+La Union,Irrigated,2019,107645.0,24079.0
+La Union,Irrigated,2020,114818.0,24613.0
+La Union,Irrigated,2021,102738.0,24219.0
+La Union,Irrigated,2022,110699.51,24279.0
+La Union,Irrigated,2023,112205.13,24289.25
+La Union,Irrigated,2024,111784.57,24285.71
+La Union,Irrigated,2025,112392.57,24322.14
+La Union,Rainfed,2016,60185.0,14316.0
+La Union,Rainfed,2017,66075.0,14348.0
+La Union,Rainfed,2018,56006.0,14290.0
+La Union,Rainfed,2019,61409.0,14284.0
+La Union,Rainfed,2020,61299.0,14256.0
+La Union,Rainfed,2021,55143.0,14134.0
+La Union,Rainfed,2022,60577.02,14145.0
+La Union,Rainfed,2023,61686.42,14145.0
+La Union,Rainfed,2024,60505.38,14113.0
+La Union,Rainfed,2025,61212.05,14118.14
+Laguna,Irrigated,2016,130596.0,31137.0
+Laguna,Irrigated,2017,129142.0,30466.0
+Laguna,Irrigated,2018,130358.53,27288.0
+Laguna,Irrigated,2019,148969.61,30336.14
+Laguna,Irrigated,2020,127442.83,27681.04
+Laguna,Irrigated,2021,116832.31,27298.0
+Laguna,Irrigated,2022,124491.01,28057.0
+Laguna,Irrigated,2023,142053.67,29326.25
+Laguna,Irrigated,2024,111209.66,27866.94
+Laguna,Irrigated,2025,163558.96,37163.48
+Laguna,Rainfed,2016,212.0,124.0
+Laguna,Rainfed,2017,216.0,147.0
+Laguna,Rainfed,2018,977.27,385.0
+Laguna,Rainfed,2019,575.56,336.82
+Laguna,Rainfed,2020,1883.82,697.21
+Laguna,Rainfed,2021,3391.71,1070.0
+Laguna,Rainfed,2022,3940.37,1263.0
+Laguna,Rainfed,2023,4201.68,1339.0
+Laguna,Rainfed,2024,3493.96,1338.93
+Laguna,Rainfed,2025,6032.09,2037.17
+Lanao del Norte,Irrigated,2016,157336.85,33934.0
+Lanao del Norte,Irrigated,2017,158999.9,33997.0
+Lanao del Norte,Irrigated,2018,159314.54,33997.0
+Lanao del Norte,Irrigated,2019,162110.19,33700.0
+Lanao del Norte,Irrigated,2020,166450.79,34480.0
+Lanao del Norte,Irrigated,2021,165534.8,33858.0
+Lanao del Norte,Irrigated,2022,171424.3,35685.0
+Lanao del Norte,Irrigated,2023,173776.65,36791.0
+Lanao del Norte,Irrigated,2024,165847.89,38250.72
+Lanao del Norte,Irrigated,2025,182900.12,39144.0
+Lanao del Norte,Rainfed,2016,21666.0,6460.0
+Lanao del Norte,Rainfed,2017,20510.0,6050.0
+Lanao del Norte,Rainfed,2018,21540.0,6200.0
+Lanao del Norte,Rainfed,2019,20241.3,5712.0
+Lanao del Norte,Rainfed,2020,21910.9,6080.0
+Lanao del Norte,Rainfed,2021,22274.08,5815.0
+Lanao del Norte,Rainfed,2022,26028.85,6526.0
+Lanao del Norte,Rainfed,2023,28978.01,7190.0
+Lanao del Norte,Rainfed,2024,34170.08,8163.0
+Lanao del Norte,Rainfed,2025,30263.63,7882.09
+Lanao del Sur,Irrigated,2016,33282.0,11419.0
+Lanao del Sur,Irrigated,2017,48763.0,15235.0
+Lanao del Sur,Irrigated,2018,48117.0,14551.0
+Lanao del Sur,Irrigated,2019,52848.0,15731.53
+Lanao del Sur,Irrigated,2020,63837.9,18856.0
+Lanao del Sur,Irrigated,2021,63796.5,18999.5
+Lanao del Sur,Irrigated,2022,65290.3,19030.0
+Lanao del Sur,Irrigated,2023,65435.77,19026.4
+Lanao del Sur,Irrigated,2024,65607.91,19025.8
+Lanao del Sur,Irrigated,2025,65758.15,19025.8
+Lanao del Sur,Rainfed,2016,104384.0,42483.0
+Lanao del Sur,Rainfed,2017,132899.0,51232.0
+Lanao del Sur,Rainfed,2018,151847.0,55250.0
+Lanao del Sur,Rainfed,2019,137192.0,54069.47
+Lanao del Sur,Rainfed,2020,153840.91,57241.0
+Lanao del Sur,Rainfed,2021,155584.56,57789.5
+Lanao del Sur,Rainfed,2022,158174.73,57937.0
+Lanao del Sur,Rainfed,2023,161662.73,57980.45
+Lanao del Sur,Rainfed,2024,162306.01,57976.85
+Lanao del Sur,Rainfed,2025,162901.48,57977.35
+Leyte,Irrigated,2016,339089.0,77542.0
+Leyte,Irrigated,2017,346354.0,78204.0
+Leyte,Irrigated,2018,350240.1,79756.0
+Leyte,Irrigated,2019,347539.44,78830.0
+Leyte,Irrigated,2020,344454.94,77623.0
+Leyte,Irrigated,2021,341691.59,78679.27
+Leyte,Irrigated,2022,338280.93,79226.0
+Leyte,Irrigated,2023,346865.42,79185.0
+Leyte,Irrigated,2024,350335.55,79192.0
+Leyte,Irrigated,2025,345921.15,80914.0
+Leyte,Rainfed,2016,134491.0,38945.7
+Leyte,Rainfed,2017,135133.0,40212.0
+Leyte,Rainfed,2018,136637.86,39538.0
+Leyte,Rainfed,2019,116246.42,34730.0
+Leyte,Rainfed,2020,117555.36,34752.0
+Leyte,Rainfed,2021,90618.16,27470.0
+Leyte,Rainfed,2022,96198.36,27694.0
+Leyte,Rainfed,2023,95383.14,27679.0
+Leyte,Rainfed,2024,89335.88,26125.0
+Leyte,Rainfed,2025,96618.01,27973.0
+Maguindanao del Norte,Irrigated,2016,,
+Maguindanao del Norte,Irrigated,2017,,
+Maguindanao del Norte,Irrigated,2018,,
+Maguindanao del Norte,Irrigated,2019,,
+Maguindanao del Norte,Irrigated,2020,,
+Maguindanao del Norte,Irrigated,2021,,
+Maguindanao del Norte,Irrigated,2022,,
+Maguindanao del Norte,Irrigated,2023,,
+Maguindanao del Norte,Irrigated,2024,78781.91,18657.6
+Maguindanao del Norte,Irrigated,2025,84251.0,18657.6
+Maguindanao del Norte,Rainfed,2016,,
+Maguindanao del Norte,Rainfed,2017,,
+Maguindanao del Norte,Rainfed,2018,,
+Maguindanao del Norte,Rainfed,2019,,
+Maguindanao del Norte,Rainfed,2020,,
+Maguindanao del Norte,Rainfed,2021,,
+Maguindanao del Norte,Rainfed,2022,,
+Maguindanao del Norte,Rainfed,2023,,
+Maguindanao del Norte,Rainfed,2024,187509.57,52002.31
+Maguindanao del Norte,Rainfed,2025,192770.0,52002.31
+Maguindanao del Sur,Irrigated,2016,98919.0,27789.0
+Maguindanao del Sur,Irrigated,2017,68735.0,19599.0
+Maguindanao del Sur,Irrigated,2018,107874.0,24562.0
+Maguindanao del Sur,Irrigated,2019,121658.08,26502.0
+Maguindanao del Sur,Irrigated,2020,126500.22,26187.62
+Maguindanao del Sur,Irrigated,2021,137707.85,25745.77
+Maguindanao del Sur,Irrigated,2022,160519.88,34297.14
+Maguindanao del Sur,Irrigated,2023,186856.6,43098.0
+Maguindanao del Sur,Irrigated,2024,107573.1,24439.4
+Maguindanao del Sur,Irrigated,2025,115444.19,24439.4
+Maguindanao del Sur,Rainfed,2016,303617.0,128765.0
+Maguindanao del Sur,Rainfed,2017,323189.0,132861.0
+Maguindanao del Sur,Rainfed,2018,325322.5,129464.0
+Maguindanao del Sur,Rainfed,2019,359055.12,110062.0
+Maguindanao del Sur,Rainfed,2020,379415.97,130236.82
+Maguindanao del Sur,Rainfed,2021,485142.22,132765.0
+Maguindanao del Sur,Rainfed,2022,439774.25,129665.38
+Maguindanao del Sur,Rainfed,2023,434739.29,120760.56
+Maguindanao del Sur,Rainfed,2024,252828.62,68758.24
+Maguindanao del Sur,Rainfed,2025,259244.0,68758.24
+Marinduque,Irrigated,2016,8196.0,2470.0
+Marinduque,Irrigated,2017,12291.0,3483.0
+Marinduque,Irrigated,2018,9105.0,2669.0
+Marinduque,Irrigated,2019,7685.0,2436.0
+Marinduque,Irrigated,2020,11215.0,3267.0
+Marinduque,Irrigated,2021,10627.0,2907.0
+Marinduque,Irrigated,2022,11392.59,3104.92
+Marinduque,Irrigated,2023,10549.0,2936.0
+Marinduque,Irrigated,2024,9230.0,2541.0
+Marinduque,Irrigated,2025,11507.08,3088.36
+Marinduque,Rainfed,2016,7842.0,3195.0
+Marinduque,Rainfed,2017,9641.0,3811.0
+Marinduque,Rainfed,2018,7996.0,3405.0
+Marinduque,Rainfed,2019,3841.0,1754.52
+Marinduque,Rainfed,2020,7058.0,2989.0
+Marinduque,Rainfed,2021,7867.0,3042.0
+Marinduque,Rainfed,2022,7526.27,2718.97
+Marinduque,Rainfed,2023,7270.0,2619.0
+Marinduque,Rainfed,2024,7296.0,2544.0
+Marinduque,Rainfed,2025,8856.07,2882.8
+Masbate,Irrigated,2016,40080.0,11808.0
+Masbate,Irrigated,2017,44796.0,12794.0
+Masbate,Irrigated,2018,42905.0,12338.0
+Masbate,Irrigated,2019,40681.26,12289.0
+Masbate,Irrigated,2020,41589.0,12474.0
+Masbate,Irrigated,2021,39992.0,12447.0
+Masbate,Irrigated,2022,35166.0,10752.0
+Masbate,Irrigated,2023,36286.2,11715.0
+Masbate,Irrigated,2024,31771.11,10649.0
+Masbate,Irrigated,2025,43585.0,13318.0
+Masbate,Rainfed,2016,109791.0,40456.0
+Masbate,Rainfed,2017,114036.0,40439.0
+Masbate,Rainfed,2018,113127.0,40072.0
+Masbate,Rainfed,2019,106978.31,39958.0
+Masbate,Rainfed,2020,106421.01,40187.0
+Masbate,Rainfed,2021,108762.0,40113.0
+Masbate,Rainfed,2022,116087.0,40953.0
+Masbate,Rainfed,2023,118867.8,40477.0
+Masbate,Rainfed,2024,105102.61,37536.0
+Masbate,Rainfed,2025,125767.0,42132.0
+Misamis Occidental,Irrigated,2016,78603.0,18372.0
+Misamis Occidental,Irrigated,2017,77226.0,17893.0
+Misamis Occidental,Irrigated,2018,79106.5,18293.0
+Misamis Occidental,Irrigated,2019,78801.0,18265.0
+Misamis Occidental,Irrigated,2020,78785.78,18169.0
+Misamis Occidental,Irrigated,2021,80715.0,18475.0
+Misamis Occidental,Irrigated,2022,78170.61,18222.08
+Misamis Occidental,Irrigated,2023,75959.0,18144.0
+Misamis Occidental,Irrigated,2024,74497.0,18133.0
+Misamis Occidental,Irrigated,2025,78099.0,18078.0
+Misamis Occidental,Rainfed,2016,5345.0,1537.0
+Misamis Occidental,Rainfed,2017,5545.0,1615.0
+Misamis Occidental,Rainfed,2018,4063.0,1225.0
+Misamis Occidental,Rainfed,2019,3818.5,1125.0
+Misamis Occidental,Rainfed,2020,3622.6,1060.0
+Misamis Occidental,Rainfed,2021,2586.4,780.0
+Misamis Occidental,Rainfed,2022,2407.35,749.83
+Misamis Occidental,Rainfed,2023,2248.0,710.0
+Misamis Occidental,Rainfed,2024,1624.4,527.0
+Misamis Occidental,Rainfed,2025,1543.1,507.0
+Misamis Oriental,Irrigated,2016,20223.15,4999.0
+Misamis Oriental,Irrigated,2017,23265.0,5521.0
+Misamis Oriental,Irrigated,2018,23771.0,5580.0
+Misamis Oriental,Irrigated,2019,23818.0,5573.0
+Misamis Oriental,Irrigated,2020,22896.05,5456.0
+Misamis Oriental,Irrigated,2021,19896.34,5135.0
+Misamis Oriental,Irrigated,2022,20980.84,5217.58
+Misamis Oriental,Irrigated,2023,22295.3,5286.0
+Misamis Oriental,Irrigated,2024,20975.11,5011.0
+Misamis Oriental,Irrigated,2025,18572.49,4373.4
+Misamis Oriental,Rainfed,2016,836.0,337.0
+Misamis Oriental,Rainfed,2017,1099.5,407.0
+Misamis Oriental,Rainfed,2018,1093.0,396.0
+Misamis Oriental,Rainfed,2019,843.58,285.0
+Misamis Oriental,Rainfed,2020,1328.17,502.0
+Misamis Oriental,Rainfed,2021,1032.7,383.0
+Misamis Oriental,Rainfed,2022,1144.53,444.04
+Misamis Oriental,Rainfed,2023,989.55,369.0
+Misamis Oriental,Rainfed,2024,870.6,322.0
+Misamis Oriental,Rainfed,2025,973.73,356.46
+Mountain Province,Irrigated,2016,13166.0,4206.0
+Mountain Province,Irrigated,2017,13991.0,4240.0
+Mountain Province,Irrigated,2018,14295.84,4233.0
+Mountain Province,Irrigated,2019,13961.75,4100.0
+Mountain Province,Irrigated,2020,13718.76,4205.25
+Mountain Province,Irrigated,2021,13875.32,4244.0
+Mountain Province,Irrigated,2022,13746.96,4220.44
+Mountain Province,Irrigated,2023,10813.92,3467.98
+Mountain Province,Irrigated,2024,10758.55,3467.7
+Mountain Province,Irrigated,2025,11092.0,3467.78
+Mountain Province,Rainfed,2016,1298.0,615.0
+Mountain Province,Rainfed,2017,2248.0,919.0
+Mountain Province,Rainfed,2018,2080.02,921.0
+Mountain Province,Rainfed,2019,2438.0,921.0
+Mountain Province,Rainfed,2020,2213.15,921.0
+Mountain Province,Rainfed,2021,1825.92,921.0
+Mountain Province,Rainfed,2022,1870.02,961.08
+Mountain Province,Rainfed,2023,1944.64,962.0
+Mountain Province,Rainfed,2024,1931.92,962.0
+Mountain Province,Rainfed,2025,1894.19,962.0
+Negros Occidental,Irrigated,2016,316867.0,79258.0
+Negros Occidental,Irrigated,2017,337227.0,84445.0
+Negros Occidental,Irrigated,2018,343258.0,85210.0
+Negros Occidental,Irrigated,2019,341857.0,85205.0
+Negros Occidental,Irrigated,2020,342184.0,85012.0
+Negros Occidental,Irrigated,2021,342403.0,85265.0
+Negros Occidental,Irrigated,2022,329754.0,85281.0
+Negros Occidental,Irrigated,2023,340199.0,85405.0
+Negros Occidental,Irrigated,2024,319542.0,82917.65
+Negros Occidental,Irrigated,2025,317782.0,93674.0
+Negros Occidental,Rainfed,2016,135715.0,38938.0
+Negros Occidental,Rainfed,2017,137647.0,40351.0
+Negros Occidental,Rainfed,2018,142780.0,40990.0
+Negros Occidental,Rainfed,2019,141732.0,41701.0
+Negros Occidental,Rainfed,2020,143504.0,41410.0
+Negros Occidental,Rainfed,2021,141131.0,41745.0
+Negros Occidental,Rainfed,2022,130781.0,41656.0
+Negros Occidental,Rainfed,2023,145854.6,43223.0
+Negros Occidental,Rainfed,2024,108329.6,33500.5
+Negros Occidental,Rainfed,2025,107376.37,37053.0
+Negros Oriental,Irrigated,2016,46724.0,15820.0
+Negros Oriental,Irrigated,2017,57501.0,18246.0
+Negros Oriental,Irrigated,2018,55121.0,17502.0
+Negros Oriental,Irrigated,2019,46576.0,15856.0
+Negros Oriental,Irrigated,2020,48197.0,16467.0
+Negros Oriental,Irrigated,2021,52840.0,18050.0
+Negros Oriental,Irrigated,2022,45402.0,16748.0
+Negros Oriental,Irrigated,2023,51222.59,17040.0
+Negros Oriental,Irrigated,2024,56123.0,18780.0
+Negros Oriental,Irrigated,2025,77701.0,22016.0
+Negros Oriental,Rainfed,2016,9020.0,4227.0
+Negros Oriental,Rainfed,2017,11804.0,4893.0
+Negros Oriental,Rainfed,2018,12469.0,5046.0
+Negros Oriental,Rainfed,2019,10308.5,4556.0
+Negros Oriental,Rainfed,2020,10786.0,4910.0
+Negros Oriental,Rainfed,2021,11336.0,5174.0
+Negros Oriental,Rainfed,2022,11523.8,5343.0
+Negros Oriental,Rainfed,2023,14633.08,5561.0
+Negros Oriental,Rainfed,2024,14350.8,5587.0
+Negros Oriental,Rainfed,2025,18784.2,6945.0
+Northern Samar,Irrigated,2016,15231.0,4450.0
+Northern Samar,Irrigated,2017,15269.0,4472.0
+Northern Samar,Irrigated,2018,10324.0,3176.0
+Northern Samar,Irrigated,2019,10730.07,3231.0
+Northern Samar,Irrigated,2020,14004.25,4240.0
+Northern Samar,Irrigated,2021,8348.0,2720.0
+Northern Samar,Irrigated,2022,7979.81,2724.71
+Northern Samar,Irrigated,2023,7845.76,2700.0
+Northern Samar,Irrigated,2024,7576.0,2602.0
+Northern Samar,Irrigated,2025,7588.0,2616.0
+Northern Samar,Rainfed,2016,95855.0,35296.0
+Northern Samar,Rainfed,2017,97316.0,36124.0
+Northern Samar,Rainfed,2018,94647.0,35321.0
+Northern Samar,Rainfed,2019,83483.2,31161.0
+Northern Samar,Rainfed,2020,99618.5,35781.0
+Northern Samar,Rainfed,2021,74485.0,27961.0
+Northern Samar,Rainfed,2022,72963.83,27543.86
+Northern Samar,Rainfed,2023,72744.51,27559.0
+Northern Samar,Rainfed,2024,68626.0,26486.0
+Northern Samar,Rainfed,2025,68452.0,26452.0
+Nueva Ecija,Irrigated,2016,1576079.0,279075.0
+Nueva Ecija,Irrigated,2017,1737108.0,290864.0
+Nueva Ecija,Irrigated,2018,1740010.81,299996.0
+Nueva Ecija,Irrigated,2019,1860078.14,312510.21
+Nueva Ecija,Irrigated,2020,1815295.86,298453.0
+Nueva Ecija,Irrigated,2021,1822245.97,304279.82
+Nueva Ecija,Irrigated,2022,1754296.11,286965.61
+Nueva Ecija,Irrigated,2023,1820369.54,288974.45
+Nueva Ecija,Irrigated,2024,1761056.05,290003.09
+Nueva Ecija,Irrigated,2025,1801091.96,296725.0
+Nueva Ecija,Rainfed,2016,108273.0,34373.0
+Nueva Ecija,Rainfed,2017,146983.0,33178.0
+Nueva Ecija,Rainfed,2018,146698.12,33181.0
+Nueva Ecija,Rainfed,2019,95883.0,23820.0
+Nueva Ecija,Rainfed,2020,89531.5,20878.0
+Nueva Ecija,Rainfed,2021,62078.0,14412.02
+Nueva Ecija,Rainfed,2022,27667.9,6085.0
+Nueva Ecija,Rainfed,2023,19489.15,4069.0
+Nueva Ecija,Rainfed,2024,11392.65,2610.0
+Nueva Ecija,Rainfed,2025,3802.12,846.0
+Nueva Vizcaya,Irrigated,2016,258649.0,58530.0
+Nueva Vizcaya,Irrigated,2017,263474.0,59074.0
+Nueva Vizcaya,Irrigated,2018,261789.0,59015.0
+Nueva Vizcaya,Irrigated,2019,261956.0,58732.0
+Nueva Vizcaya,Irrigated,2020,245203.0,53966.0
+Nueva Vizcaya,Irrigated,2021,298907.0,62338.0
+Nueva Vizcaya,Irrigated,2022,276919.63,62393.25
+Nueva Vizcaya,Irrigated,2023,289970.89,64503.99
+Nueva Vizcaya,Irrigated,2024,282025.9,62914.0
+Nueva Vizcaya,Irrigated,2025,294161.4,58971.0
+Nueva Vizcaya,Rainfed,2016,11175.0,3677.0
+Nueva Vizcaya,Rainfed,2017,10043.0,3250.0
+Nueva Vizcaya,Rainfed,2018,8281.0,2603.0
+Nueva Vizcaya,Rainfed,2019,8044.5,2572.0
+Nueva Vizcaya,Rainfed,2020,8652.78,2611.0
+Nueva Vizcaya,Rainfed,2021,9270.4,2768.0
+Nueva Vizcaya,Rainfed,2022,7957.5,2443.0
+Nueva Vizcaya,Rainfed,2023,8675.88,2821.0
+Nueva Vizcaya,Rainfed,2024,5183.99,1629.0
+Nueva Vizcaya,Rainfed,2025,5199.86,1603.0
+Occidental Mindoro,Irrigated,2016,246490.0,57715.0
+Occidental Mindoro,Irrigated,2017,239592.0,57559.0
+Occidental Mindoro,Irrigated,2018,258095.0,59419.0
+Occidental Mindoro,Irrigated,2019,230373.0,54594.0
+Occidental Mindoro,Irrigated,2020,216695.0,52717.0
+Occidental Mindoro,Irrigated,2021,258025.0,58250.0
+Occidental Mindoro,Irrigated,2022,252297.22,57639.26
+Occidental Mindoro,Irrigated,2023,260157.88,57407.54
+Occidental Mindoro,Irrigated,2024,235601.9,56262.08
+Occidental Mindoro,Irrigated,2025,348828.29,76557.47
+Occidental Mindoro,Rainfed,2016,111347.0,28585.0
+Occidental Mindoro,Rainfed,2017,100397.0,28529.0
+Occidental Mindoro,Rainfed,2018,116128.0,28565.0
+Occidental Mindoro,Rainfed,2019,117476.0,28602.0
+Occidental Mindoro,Rainfed,2020,93309.0,26713.0
+Occidental Mindoro,Rainfed,2021,108926.7,27720.38
+Occidental Mindoro,Rainfed,2022,110122.01,27986.0
+Occidental Mindoro,Rainfed,2023,67588.61,18010.8
+Occidental Mindoro,Rainfed,2024,68683.35,18366.93
+Occidental Mindoro,Rainfed,2025,97435.33,26501.98
+Oriental Mindoro,Irrigated,2016,336078.0,87289.0
+Oriental Mindoro,Irrigated,2017,364153.0,87920.0
+Oriental Mindoro,Irrigated,2018,377321.12,89137.0
+Oriental Mindoro,Irrigated,2019,363327.71,88191.0
+Oriental Mindoro,Irrigated,2020,374683.1,83844.6
+Oriental Mindoro,Irrigated,2021,340002.74,85493.0
+Oriental Mindoro,Irrigated,2022,322873.78,84657.51
+Oriental Mindoro,Irrigated,2023,312077.22,83953.0
+Oriental Mindoro,Irrigated,2024,298348.7,84121.3
+Oriental Mindoro,Irrigated,2025,308366.66,85718.85
+Oriental Mindoro,Rainfed,2016,47530.0,16701.0
+Oriental Mindoro,Rainfed,2017,56312.0,17589.0
+Oriental Mindoro,Rainfed,2018,58388.25,17539.0
+Oriental Mindoro,Rainfed,2019,56674.29,17145.0
+Oriental Mindoro,Rainfed,2020,56284.22,16052.0
+Oriental Mindoro,Rainfed,2021,54861.77,16723.0
+Oriental Mindoro,Rainfed,2022,55630.88,16935.81
+Oriental Mindoro,Rainfed,2023,53371.46,17340.52
+Oriental Mindoro,Rainfed,2024,50483.46,16707.92
+Oriental Mindoro,Rainfed,2025,49749.09,16833.31
+Palawan,Irrigated,2016,182874.0,48503.0
+Palawan,Irrigated,2017,208941.0,53413.0
+Palawan,Irrigated,2018,229539.0,55802.0
+Palawan,Irrigated,2019,238309.0,56063.0
+Palawan,Irrigated,2020,243545.0,56828.0
+Palawan,Irrigated,2021,251514.0,60036.0
+Palawan,Irrigated,2022,267223.13,63293.0
+Palawan,Irrigated,2023,285628.65,67100.0
+Palawan,Irrigated,2024,279653.5,65852.0
+Palawan,Irrigated,2025,280078.71,64981.28
+Palawan,Rainfed,2016,108807.0,33395.0
+Palawan,Rainfed,2017,132324.0,39300.0
+Palawan,Rainfed,2018,137493.0,39260.0
+Palawan,Rainfed,2019,143395.0,40981.0
+Palawan,Rainfed,2020,143627.0,40387.0
+Palawan,Rainfed,2021,156758.0,45843.0
+Palawan,Rainfed,2022,166172.33,47825.0
+Palawan,Rainfed,2023,176296.75,50360.0
+Palawan,Rainfed,2024,174185.61,49885.0
+Palawan,Rainfed,2025,174448.89,49596.3
+Pampanga,Irrigated,2016,416692.0,90420.0
+Pampanga,Irrigated,2017,423177.0,90814.0
+Pampanga,Irrigated,2018,426207.0,89673.0
+Pampanga,Irrigated,2019,450211.84,91189.0
+Pampanga,Irrigated,2020,421937.8,86152.12
+Pampanga,Irrigated,2021,476974.6,94590.7
+Pampanga,Irrigated,2022,474339.44,98182.85
+Pampanga,Irrigated,2023,463526.28,94221.0
+Pampanga,Irrigated,2024,421586.75,87406.37
+Pampanga,Irrigated,2025,418908.75,89802.0
+Pampanga,Rainfed,2016,4955.0,1395.0
+Pampanga,Rainfed,2017,6229.0,1474.0
+Pampanga,Rainfed,2018,5965.0,1405.0
+Pampanga,Rainfed,2019,1148.0,280.0
+Pampanga,Rainfed,2020,0.0,0.0
+Pampanga,Rainfed,2021,0.0,0.0
+Pampanga,Rainfed,2022,0.0,0.0
+Pampanga,Rainfed,2023,0.0,0.0
+Pampanga,Rainfed,2024,0.0,0.0
+Pampanga,Rainfed,2025,0.0,0.0
+Pangasinan,Irrigated,2016,802081.0,179378.0
+Pangasinan,Irrigated,2017,816631.0,176784.0
+Pangasinan,Irrigated,2018,785493.0,172941.0
+Pangasinan,Irrigated,2019,802253.0,172758.0
+Pangasinan,Irrigated,2020,814862.0,171774.0
+Pangasinan,Irrigated,2021,829477.0,173493.0
+Pangasinan,Irrigated,2022,845801.0,173834.0
+Pangasinan,Irrigated,2023,856501.03,175792.0
+Pangasinan,Irrigated,2024,841488.0,173641.0
+Pangasinan,Irrigated,2025,839928.97,175324.0
+Pangasinan,Rainfed,2016,308484.0,81261.0
+Pangasinan,Rainfed,2017,308434.0,81583.0
+Pangasinan,Rainfed,2018,291546.0,80064.0
+Pangasinan,Rainfed,2019,302139.0,79861.0
+Pangasinan,Rainfed,2020,320517.0,79763.0
+Pangasinan,Rainfed,2021,333159.0,80884.0
+Pangasinan,Rainfed,2022,373132.0,81573.0
+Pangasinan,Rainfed,2023,375137.02,82308.0
+Pangasinan,Rainfed,2024,372182.0,82571.0
+Pangasinan,Rainfed,2025,373383.0,83747.0
+Puerto Princesa City,Irrigated,2016,,
+Puerto Princesa City,Irrigated,2017,,
+Puerto Princesa City,Irrigated,2018,,
+Puerto Princesa City,Irrigated,2019,,
+Puerto Princesa City,Irrigated,2020,,
+Puerto Princesa City,Irrigated,2021,,
+Puerto Princesa City,Irrigated,2022,,
+Puerto Princesa City,Irrigated,2023,,
+Puerto Princesa City,Irrigated,2024,,
+Puerto Princesa City,Irrigated,2025,,
+Puerto Princesa City,Rainfed,2016,,
+Puerto Princesa City,Rainfed,2017,,
+Puerto Princesa City,Rainfed,2018,,
+Puerto Princesa City,Rainfed,2019,,
+Puerto Princesa City,Rainfed,2020,,
+Puerto Princesa City,Rainfed,2021,,
+Puerto Princesa City,Rainfed,2022,,
+Puerto Princesa City,Rainfed,2023,,
+Puerto Princesa City,Rainfed,2024,,
+Puerto Princesa City,Rainfed,2025,,
+Quezon,Irrigated,2016,104594.0,28280.0
+Quezon,Irrigated,2017,105758.0,28767.0
+Quezon,Irrigated,2018,114259.0,29104.0
+Quezon,Irrigated,2019,101224.42,28606.0
+Quezon,Irrigated,2020,117940.6,30458.0
+Quezon,Irrigated,2021,127357.0,32855.0
+Quezon,Irrigated,2022,113964.0,30860.0
+Quezon,Irrigated,2023,132266.0,33035.0
+Quezon,Irrigated,2024,94284.44,26977.86
+Quezon,Irrigated,2025,102209.85,30249.0
+Quezon,Rainfed,2016,63518.0,24640.0
+Quezon,Rainfed,2017,67470.0,25277.0
+Quezon,Rainfed,2018,63111.25,20747.0
+Quezon,Rainfed,2019,36219.93,15577.0
+Quezon,Rainfed,2020,68238.0,22873.0
+Quezon,Rainfed,2021,75726.0,23237.0
+Quezon,Rainfed,2022,71914.5,21437.0
+Quezon,Rainfed,2023,72363.0,21354.0
+Quezon,Rainfed,2024,46657.24,16023.78
+Quezon,Rainfed,2025,48342.5,15685.0
+Quirino,Irrigated,2016,81417.0,19990.0
+Quirino,Irrigated,2017,85308.0,20160.0
+Quirino,Irrigated,2018,82862.0,20377.73
+Quirino,Irrigated,2019,95200.0,22065.0
+Quirino,Irrigated,2020,104853.0,22656.0
+Quirino,Irrigated,2021,117388.0,24007.0
+Quirino,Irrigated,2022,108501.63,23389.19
+Quirino,Irrigated,2023,109950.73,23232.4
+Quirino,Irrigated,2024,94507.16,21659.0
+Quirino,Irrigated,2025,104798.89,21833.16
+Quirino,Rainfed,2016,4372.0,1900.0
+Quirino,Rainfed,2017,6275.0,2380.0
+Quirino,Rainfed,2018,5244.0,2463.0
+Quirino,Rainfed,2019,4783.89,2084.0
+Quirino,Rainfed,2020,5665.36,2363.0
+Quirino,Rainfed,2021,6836.6,2703.0
+Quirino,Rainfed,2022,8477.04,3599.0
+Quirino,Rainfed,2023,11078.29,3333.96
+Quirino,Rainfed,2024,8635.0,3296.0
+Quirino,Rainfed,2025,8604.58,3025.8
+Rizal,Irrigated,2016,27348.0,6634.0
+Rizal,Irrigated,2017,25692.0,6645.0
+Rizal,Irrigated,2018,24362.58,6398.63
+Rizal,Irrigated,2019,16611.56,5078.2
+Rizal,Irrigated,2020,12442.52,3538.26
+Rizal,Irrigated,2021,21782.16,5162.75
+Rizal,Irrigated,2022,21752.86,5204.0
+Rizal,Irrigated,2023,21519.02,5578.0
+Rizal,Irrigated,2024,17157.82,4589.03
+Rizal,Irrigated,2025,16885.69,4590.0
+Rizal,Rainfed,2016,5413.0,1620.0
+Rizal,Rainfed,2017,5577.0,1855.0
+Rizal,Rainfed,2018,2816.33,982.0
+Rizal,Rainfed,2019,2203.65,915.05
+Rizal,Rainfed,2020,1344.07,856.9
+Rizal,Rainfed,2021,1643.2,686.0
+Rizal,Rainfed,2022,1750.24,653.0
+Rizal,Rainfed,2023,1997.64,655.0
+Rizal,Rainfed,2024,764.99,319.64
+Rizal,Rainfed,2025,1228.0,482.0
+Romblon,Irrigated,2016,17909.0,5049.0
+Romblon,Irrigated,2017,20504.0,5509.0
+Romblon,Irrigated,2018,20984.0,5645.0
+Romblon,Irrigated,2019,18978.0,5076.47
+Romblon,Irrigated,2020,19886.0,5200.0
+Romblon,Irrigated,2021,19786.0,5121.0
+Romblon,Irrigated,2022,20611.24,5291.84
+Romblon,Irrigated,2023,21065.61,5714.0
+Romblon,Irrigated,2024,18041.44,5059.7
+Romblon,Irrigated,2025,20557.0,5393.0
+Romblon,Rainfed,2016,13335.0,4940.0
+Romblon,Rainfed,2017,15675.0,5334.0
+Romblon,Rainfed,2018,15939.0,5349.0
+Romblon,Rainfed,2019,15138.0,5060.0
+Romblon,Rainfed,2020,16847.0,5243.0
+Romblon,Rainfed,2021,16915.0,4995.0
+Romblon,Rainfed,2022,18084.25,5212.98
+Romblon,Rainfed,2023,16378.88,4744.0
+Romblon,Rainfed,2024,16341.75,4918.0
+Romblon,Rainfed,2025,14393.0,4074.0
+Samar,Irrigated,2016,17215.0,4613.0
+Samar,Irrigated,2017,16793.0,4553.0
+Samar,Irrigated,2018,15980.0,4596.0
+Samar,Irrigated,2019,16589.7,4705.0
+Samar,Irrigated,2020,20160.0,5526.0
+Samar,Irrigated,2021,20305.76,5717.0
+Samar,Irrigated,2022,20213.05,5995.0
+Samar,Irrigated,2023,20249.53,6004.0
+Samar,Irrigated,2024,19863.76,5608.46
+Samar,Irrigated,2025,21806.9,6426.98
+Samar,Rainfed,2016,132092.0,49603.0
+Samar,Rainfed,2017,134399.0,51409.0
+Samar,Rainfed,2018,135587.0,51716.0
+Samar,Rainfed,2019,133913.0,51482.0
+Samar,Rainfed,2020,145983.1,54171.0
+Samar,Rainfed,2021,143944.54,52705.0
+Samar,Rainfed,2022,134637.56,50219.0
+Samar,Rainfed,2023,133205.21,47430.0
+Samar,Rainfed,2024,124848.67,39770.3
+Samar,Rainfed,2025,106815.58,33946.86
+Sarangani,Irrigated,2016,31733.0,9659.0
+Sarangani,Irrigated,2017,33049.0,9980.0
+Sarangani,Irrigated,2018,31660.0,9561.0
+Sarangani,Irrigated,2019,31772.0,9317.0
+Sarangani,Irrigated,2020,32576.89,9935.82
+Sarangani,Irrigated,2021,34471.85,9964.98
+Sarangani,Irrigated,2022,33344.44,10151.74
+Sarangani,Irrigated,2023,33792.97,10145.98
+Sarangani,Irrigated,2024,30927.14,9142.01
+Sarangani,Irrigated,2025,33945.37,9856.66
+Sarangani,Rainfed,2016,9514.0,3520.0
+Sarangani,Rainfed,2017,8569.0,3274.0
+Sarangani,Rainfed,2018,7703.7,2929.0
+Sarangani,Rainfed,2019,6723.0,2325.0
+Sarangani,Rainfed,2020,6532.39,2331.98
+Sarangani,Rainfed,2021,6731.01,2284.99
+Sarangani,Rainfed,2022,6399.14,2283.14
+Sarangani,Rainfed,2023,6439.97,2281.98
+Sarangani,Rainfed,2024,6518.0,2188.66
+Sarangani,Rainfed,2025,6976.41,2336.97
+Siquijor,Irrigated,2016,1689.0,492.0
+Siquijor,Irrigated,2017,2376.0,610.0
+Siquijor,Irrigated,2018,2247.0,623.0
+Siquijor,Irrigated,2019,1322.0,426.0
+Siquijor,Irrigated,2020,1369.0,396.0
+Siquijor,Irrigated,2021,2223.0,510.0
+Siquijor,Irrigated,2022,3030.69,681.41
+Siquijor,Irrigated,2023,2208.39,615.0
+Siquijor,Irrigated,2024,1246.24,345.0
+Siquijor,Irrigated,2025,1730.58,411.0
+Siquijor,Rainfed,2016,0.0,0.0
+Siquijor,Rainfed,2017,286.0,114.0
+Siquijor,Rainfed,2018,176.0,67.0
+Siquijor,Rainfed,2019,66.0,32.0
+Siquijor,Rainfed,2020,133.0,51.0
+Siquijor,Rainfed,2021,320.0,99.0
+Siquijor,Rainfed,2022,452.93,132.16
+Siquijor,Rainfed,2023,244.53,88.0
+Siquijor,Rainfed,2024,105.14,33.0
+Siquijor,Rainfed,2025,248.3,67.0
+Sorsogon,Irrigated,2016,106005.0,25199.0
+Sorsogon,Irrigated,2017,107459.0,24853.0
+Sorsogon,Irrigated,2018,109765.0,24776.0
+Sorsogon,Irrigated,2019,94080.0,21356.0
+Sorsogon,Irrigated,2020,110490.0,24691.0
+Sorsogon,Irrigated,2021,113741.0,25236.0
+Sorsogon,Irrigated,2022,109348.45,24734.0
+Sorsogon,Irrigated,2023,106718.75,24159.43
+Sorsogon,Irrigated,2024,92603.66,21741.1
+Sorsogon,Irrigated,2025,80505.44,23154.82
+Sorsogon,Rainfed,2016,27418.0,8446.0
+Sorsogon,Rainfed,2017,35689.0,9720.0
+Sorsogon,Rainfed,2018,38105.0,10202.0
+Sorsogon,Rainfed,2019,29376.0,7944.0
+Sorsogon,Rainfed,2020,34547.0,8852.0
+Sorsogon,Rainfed,2021,37052.4,9134.0
+Sorsogon,Rainfed,2022,42140.26,10389.0
+Sorsogon,Rainfed,2023,38542.59,9516.0
+Sorsogon,Rainfed,2024,33667.58,8852.06
+Sorsogon,Rainfed,2025,23326.14,6965.58
+South Cotabato,Irrigated,2016,265219.0,65215.0
+South Cotabato,Irrigated,2017,306390.0,75351.0
+South Cotabato,Irrigated,2018,302318.0,74086.0
+South Cotabato,Irrigated,2019,267260.0,67571.36
+South Cotabato,Irrigated,2020,262462.0,69478.0
+South Cotabato,Irrigated,2021,266624.0,69374.0
+South Cotabato,Irrigated,2022,255029.0,68581.0
+South Cotabato,Irrigated,2023,262509.0,70797.0
+South Cotabato,Irrigated,2024,254589.0,68192.0
+South Cotabato,Irrigated,2025,255047.14,70431.0
+South Cotabato,Rainfed,2016,42245.0,14534.0
+South Cotabato,Rainfed,2017,52173.0,16865.0
+South Cotabato,Rainfed,2018,46488.0,16700.0
+South Cotabato,Rainfed,2019,37038.0,14121.66
+South Cotabato,Rainfed,2020,43881.16,15384.0
+South Cotabato,Rainfed,2021,47007.0,15944.0
+South Cotabato,Rainfed,2022,44525.52,15270.0
+South Cotabato,Rainfed,2023,47842.32,16071.0
+South Cotabato,Rainfed,2024,51686.0,17463.0
+South Cotabato,Rainfed,2025,53070.83,19216.0
+Southern Leyte,Irrigated,2016,84036.0,18975.0
+Southern Leyte,Irrigated,2017,70571.0,18796.0
+Southern Leyte,Irrigated,2018,82406.0,18675.0
+Southern Leyte,Irrigated,2019,76472.0,17731.0
+Southern Leyte,Irrigated,2020,77578.0,17646.0
+Southern Leyte,Irrigated,2021,73845.0,17457.0
+Southern Leyte,Irrigated,2022,58026.65,14618.86
+Southern Leyte,Irrigated,2023,57623.7,14545.0
+Southern Leyte,Irrigated,2024,55604.0,13641.0
+Southern Leyte,Irrigated,2025,47896.4,12351.0
+Southern Leyte,Rainfed,2016,7052.0,2486.0
+Southern Leyte,Rainfed,2017,4765.0,2149.0
+Southern Leyte,Rainfed,2018,5739.0,2129.0
+Southern Leyte,Rainfed,2019,4068.0,1508.0
+Southern Leyte,Rainfed,2020,3935.6,1450.0
+Southern Leyte,Rainfed,2021,4669.0,1487.77
+Southern Leyte,Rainfed,2022,4213.08,1384.93
+Southern Leyte,Rainfed,2023,4478.88,1446.0
+Southern Leyte,Rainfed,2024,3536.0,1147.0
+Southern Leyte,Rainfed,2025,2769.0,928.0
+Sultan Kudarat,Irrigated,2016,357460.0,90774.0
+Sultan Kudarat,Irrigated,2017,360001.0,98638.0
+Sultan Kudarat,Irrigated,2018,368417.0,96343.25
+Sultan Kudarat,Irrigated,2019,323832.84,87458.75
+Sultan Kudarat,Irrigated,2020,339480.98,88887.0
+Sultan Kudarat,Irrigated,2021,363140.24,95757.73
+Sultan Kudarat,Irrigated,2022,337616.0,91629.0
+Sultan Kudarat,Irrigated,2023,353105.2,90642.0
+Sultan Kudarat,Irrigated,2024,334063.0,89474.0
+Sultan Kudarat,Irrigated,2025,327733.0,89331.0
+Sultan Kudarat,Rainfed,2016,60514.0,19590.0
+Sultan Kudarat,Rainfed,2017,59085.0,21201.0
+Sultan Kudarat,Rainfed,2018,62579.0,21731.0
+Sultan Kudarat,Rainfed,2019,52916.47,19832.0
+Sultan Kudarat,Rainfed,2020,57419.0,20578.0
+Sultan Kudarat,Rainfed,2021,59241.0,22312.0
+Sultan Kudarat,Rainfed,2022,56390.61,20838.0
+Sultan Kudarat,Rainfed,2023,53824.43,19468.0
+Sultan Kudarat,Rainfed,2024,51075.0,19483.0
+Sultan Kudarat,Rainfed,2025,53553.0,19940.0
+Sulu,Irrigated,2016,200.0,70.0
+Sulu,Irrigated,2017,300.0,80.0
+Sulu,Irrigated,2018,410.0,90.0
+Sulu,Irrigated,2019,420.0,110.0
+Sulu,Irrigated,2020,80.0,10.0
+Sulu,Irrigated,2021,78.0,20.0
+Sulu,Irrigated,2022,0.0,0.0
+Sulu,Irrigated,2023,0.0,0.0
+Sulu,Irrigated,2024,0.0,0.0
+Sulu,Irrigated,2025,0.0,0.0
+Sulu,Rainfed,2016,1650.0,1200.0
+Sulu,Rainfed,2017,2156.0,1309.0
+Sulu,Rainfed,2018,2760.0,1402.0
+Sulu,Rainfed,2019,2226.0,1300.0
+Sulu,Rainfed,2020,800.0,503.0
+Sulu,Rainfed,2021,1836.0,1097.0
+Sulu,Rainfed,2022,1052.96,614.0
+Sulu,Rainfed,2023,490.0,288.0
+Sulu,Rainfed,2024,29.0,17.0
+Sulu,Rainfed,2025,36.0,21.0
+Surigao del Norte,Irrigated,2016,38972.0,13707.0
+Surigao del Norte,Irrigated,2017,38674.0,12301.0
+Surigao del Norte,Irrigated,2018,45525.15,13841.0
+Surigao del Norte,Irrigated,2019,48938.0,14493.69
+Surigao del Norte,Irrigated,2020,50304.75,14279.51
+Surigao del Norte,Irrigated,2021,44624.45,13012.0
+Surigao del Norte,Irrigated,2022,42193.28,12853.0
+Surigao del Norte,Irrigated,2023,47394.0,12976.0
+Surigao del Norte,Irrigated,2024,48087.0,13018.0
+Surigao del Norte,Irrigated,2025,45955.0,12649.0
+Surigao del Norte,Rainfed,2016,10636.0,5162.0
+Surigao del Norte,Rainfed,2017,13885.0,5291.0
+Surigao del Norte,Rainfed,2018,16409.14,5844.0
+Surigao del Norte,Rainfed,2019,18072.2,5946.0
+Surigao del Norte,Rainfed,2020,19191.35,5909.24
+Surigao del Norte,Rainfed,2021,19373.19,6019.0
+Surigao del Norte,Rainfed,2022,17349.25,6019.0
+Surigao del Norte,Rainfed,2023,21150.0,6145.0
+Surigao del Norte,Rainfed,2024,21606.51,6180.0
+Surigao del Norte,Rainfed,2025,21167.0,6266.0
+Surigao del Sur,Irrigated,2016,71824.0,21907.0
+Surigao del Sur,Irrigated,2017,64151.0,20252.0
+Surigao del Sur,Irrigated,2018,73636.2,23159.0
+Surigao del Sur,Irrigated,2019,60285.59,19168.25
+Surigao del Sur,Irrigated,2020,66623.57,19569.3
+Surigao del Sur,Irrigated,2021,54740.69,17603.0
+Surigao del Sur,Irrigated,2022,57160.29,17936.37
+Surigao del Sur,Irrigated,2023,56530.0,17998.0
+Surigao del Sur,Irrigated,2024,68395.0,18461.0
+Surigao del Sur,Irrigated,2025,64014.0,18948.0
+Surigao del Sur,Rainfed,2016,25118.0,8442.0
+Surigao del Sur,Rainfed,2017,30601.0,10989.0
+Surigao del Sur,Rainfed,2018,26280.0,9433.0
+Surigao del Sur,Rainfed,2019,23030.71,9042.78
+Surigao del Sur,Rainfed,2020,20406.45,7104.0
+Surigao del Sur,Rainfed,2021,20728.05,7372.0
+Surigao del Sur,Rainfed,2022,26386.9,9396.17
+Surigao del Sur,Rainfed,2023,27429.0,9438.0
+Surigao del Sur,Rainfed,2024,32708.0,10145.0
+Surigao del Sur,Rainfed,2025,29659.0,9921.48
+Tarlac,Irrigated,2016,522975.0,122859.0
+Tarlac,Irrigated,2017,543430.0,125631.0
+Tarlac,Irrigated,2018,545225.95,124536.0
+Tarlac,Irrigated,2019,563189.0,130609.76
+Tarlac,Irrigated,2020,539562.95,128510.0
+Tarlac,Irrigated,2021,585616.81,134568.0
+Tarlac,Irrigated,2022,586344.56,136578.0
+Tarlac,Irrigated,2023,592478.23,135970.0
+Tarlac,Irrigated,2024,603758.0,136887.0
+Tarlac,Irrigated,2025,607263.45,136558.0
+Tarlac,Rainfed,2016,42017.0,10921.0
+Tarlac,Rainfed,2017,35583.0,9444.0
+Tarlac,Rainfed,2018,23636.0,6399.0
+Tarlac,Rainfed,2019,32274.0,8262.0
+Tarlac,Rainfed,2020,33774.0,8366.0
+Tarlac,Rainfed,2021,19514.0,5121.0
+Tarlac,Rainfed,2022,13232.0,3385.0
+Tarlac,Rainfed,2023,16190.57,3766.0
+Tarlac,Rainfed,2024,16141.0,3800.0
+Tarlac,Rainfed,2025,15659.15,3778.0
+Tawi-tawi,Irrigated,2016,0.0,0.0
+Tawi-tawi,Irrigated,2017,0.0,0.0
+Tawi-tawi,Irrigated,2018,0.0,0.0
+Tawi-tawi,Irrigated,2019,0.0,0.0
+Tawi-tawi,Irrigated,2020,0.0,0.0
+Tawi-tawi,Irrigated,2021,0.0,0.0
+Tawi-tawi,Irrigated,2022,0.0,0.0
+Tawi-tawi,Irrigated,2023,0.0,0.0
+Tawi-tawi,Irrigated,2024,0.0,0.0
+Tawi-tawi,Irrigated,2025,0.0,0.0
+Tawi-tawi,Rainfed,2016,278.0,131.0
+Tawi-tawi,Rainfed,2017,253.0,121.0
+Tawi-tawi,Rainfed,2018,35.0,17.0
+Tawi-tawi,Rainfed,2019,249.94,121.0
+Tawi-tawi,Rainfed,2020,344.87,165.0
+Tawi-tawi,Rainfed,2021,324.0,141.0
+Tawi-tawi,Rainfed,2022,338.0,141.0
+Tawi-tawi,Rainfed,2023,516.0,246.0
+Tawi-tawi,Rainfed,2024,509.0,266.0
+Tawi-tawi,Rainfed,2025,847.01,409.0
+Zambales,Irrigated,2016,93269.12,26229.0
+Zambales,Irrigated,2017,97388.0,24800.0
+Zambales,Irrigated,2018,98322.0,25294.0
+Zambales,Irrigated,2019,105097.97,23603.0
+Zambales,Irrigated,2020,127345.16,28211.0
+Zambales,Irrigated,2021,117485.16,26347.0
+Zambales,Irrigated,2022,102020.84,23928.66
+Zambales,Irrigated,2023,105965.82,25242.61
+Zambales,Irrigated,2024,106863.09,23498.23
+Zambales,Irrigated,2025,117695.44,25645.36
+Zambales,Rainfed,2016,18953.0,6237.0
+Zambales,Rainfed,2017,30373.0,8010.0
+Zambales,Rainfed,2018,28184.0,7818.0
+Zambales,Rainfed,2019,33274.34,7824.0
+Zambales,Rainfed,2020,30874.5,7789.0
+Zambales,Rainfed,2021,37085.9,8624.0
+Zambales,Rainfed,2022,34783.57,9076.65
+Zambales,Rainfed,2023,36261.95,8901.0
+Zambales,Rainfed,2024,40292.35,9022.41
+Zambales,Rainfed,2025,32895.15,8650.0
+Zamboanga City,Irrigated,2016,20846.0,5094.0
+Zamboanga City,Irrigated,2017,19392.0,4944.0
+Zamboanga City,Irrigated,2018,22275.58,5391.0
+Zamboanga City,Irrigated,2019,20235.48,4736.74
+Zamboanga City,Irrigated,2020,22334.74,4786.5
+Zamboanga City,Irrigated,2021,0.0,0.0
+Zamboanga City,Irrigated,2022,0.0,0.0
+Zamboanga City,Irrigated,2023,0.0,0.0
+Zamboanga City,Irrigated,2024,0.0,0.0
+Zamboanga City,Irrigated,2025,16336.88,3572.81
+Zamboanga City,Rainfed,2016,7170.0,2421.0
+Zamboanga City,Rainfed,2017,7450.0,2480.0
+Zamboanga City,Rainfed,2018,7234.7,2527.0
+Zamboanga City,Rainfed,2019,5393.8,1902.4
+Zamboanga City,Rainfed,2020,5683.44,1762.49
+Zamboanga City,Rainfed,2021,0.0,0.0
+Zamboanga City,Rainfed,2022,0.0,0.0
+Zamboanga City,Rainfed,2023,0.0,0.0
+Zamboanga City,Rainfed,2024,0.0,0.0
+Zamboanga City,Rainfed,2025,2970.01,885.1
+Zamboanga Sibugay,Irrigated,2016,73421.87,17601.0
+Zamboanga Sibugay,Irrigated,2017,86146.0,18443.0
+Zamboanga Sibugay,Irrigated,2018,86695.93,19571.14
+Zamboanga Sibugay,Irrigated,2019,84476.6,18989.0
+Zamboanga Sibugay,Irrigated,2020,82492.27,19153.0
+Zamboanga Sibugay,Irrigated,2021,85979.65,19415.0
+Zamboanga Sibugay,Irrigated,2022,87154.92,19696.0
+Zamboanga Sibugay,Irrigated,2023,92722.88,21246.16
+Zamboanga Sibugay,Irrigated,2024,81613.6,18971.63
+Zamboanga Sibugay,Irrigated,2025,93808.51,21399.06
+Zamboanga Sibugay,Rainfed,2016,84327.5,25487.0
+Zamboanga Sibugay,Rainfed,2017,102740.0,25608.0
+Zamboanga Sibugay,Rainfed,2018,98132.74,25747.0
+Zamboanga Sibugay,Rainfed,2019,94139.77,25541.0
+Zamboanga Sibugay,Rainfed,2020,92316.35,24474.0
+Zamboanga Sibugay,Rainfed,2021,93027.55,24373.0
+Zamboanga Sibugay,Rainfed,2022,94369.7,26136.0
+Zamboanga Sibugay,Rainfed,2023,86376.33,24156.37
+Zamboanga Sibugay,Rainfed,2024,83063.16,23739.16
+Zamboanga Sibugay,Rainfed,2025,91427.1,23929.27
+Zamboanga del Norte,Irrigated,2016,41363.0,11770.0
+Zamboanga del Norte,Irrigated,2017,57092.0,15270.0
+Zamboanga del Norte,Irrigated,2018,67710.46,15530.0
+Zamboanga del Norte,Irrigated,2019,57836.32,14671.0
+Zamboanga del Norte,Irrigated,2020,56354.88,14671.0
+Zamboanga del Norte,Irrigated,2021,67747.04,16506.51
+Zamboanga del Norte,Irrigated,2022,62406.3,16229.28
+Zamboanga del Norte,Irrigated,2023,58944.39,15817.44
+Zamboanga del Norte,Irrigated,2024,59779.68,15035.73
+Zamboanga del Norte,Irrigated,2025,67063.44,15994.14
+Zamboanga del Norte,Rainfed,2016,44452.0,19171.0
+Zamboanga del Norte,Rainfed,2017,47718.0,20693.0
+Zamboanga del Norte,Rainfed,2018,64601.9,22806.0
+Zamboanga del Norte,Rainfed,2019,47562.67,17109.0
+Zamboanga del Norte,Rainfed,2020,52040.52,20042.0
+Zamboanga del Norte,Rainfed,2021,51661.96,18971.63
+Zamboanga del Norte,Rainfed,2022,52084.67,18117.4
+Zamboanga del Norte,Rainfed,2023,51970.11,17623.15
+Zamboanga del Norte,Rainfed,2024,46317.12,16245.57
+Zamboanga del Norte,Rainfed,2025,62234.14,19082.99
+Zamboanga del Sur,Irrigated,2016,246145.53,56232.0
+Zamboanga del Sur,Irrigated,2017,290905.0,61721.0
+Zamboanga del Sur,Irrigated,2018,269314.67,58630.78
+Zamboanga del Sur,Irrigated,2019,279045.89,59642.7
+Zamboanga del Sur,Irrigated,2020,241648.5,50547.9
+Zamboanga del Sur,Irrigated,2021,275949.29,58140.02
+Zamboanga del Sur,Irrigated,2022,269566.37,59207.27
+Zamboanga del Sur,Irrigated,2023,307773.75,66044.49
+Zamboanga del Sur,Irrigated,2024,305413.91,67111.42
+Zamboanga del Sur,Irrigated,2025,309682.79,64056.1
+Zamboanga del Sur,Rainfed,2016,63385.0,17515.0
+Zamboanga del Sur,Rainfed,2017,89147.0,23229.0
+Zamboanga del Sur,Rainfed,2018,112707.46,27337.4
+Zamboanga del Sur,Rainfed,2019,88746.26,22347.27
+Zamboanga del Sur,Rainfed,2020,92536.35,22189.7
+Zamboanga del Sur,Rainfed,2021,92989.36,24494.38
+Zamboanga del Sur,Rainfed,2022,86114.57,22982.73
+Zamboanga del Sur,Rainfed,2023,106076.85,25679.04
+Zamboanga del Sur,Rainfed,2024,106057.33,24190.61
+Zamboanga del Sur,Rainfed,2025,109365.8,25265.62
