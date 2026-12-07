@@ -1,11 +1,24 @@
-# Ignore processed/regenerated data, but keep raw PSA inputs
+# Python & environment
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data: keep raw CSVs and empty processed/ folder structure, ignore generated CSVs
 data/*
 !data/raw/
 data/raw/*
 !data/raw/*.csv
+!data/processed/
+data/processed/*
+!data/processed/.gitkeep
 
-# Ignore presentation drafts, but keep generated report figures
+# Reports: keep figures and presentation folder structure
 reports/*
 !reports/figures/
 reports/figures/*
 !reports/figures/*.png
+!reports/presentation/
+reports/presentation/*
+!reports/presentation/.gitkeep
