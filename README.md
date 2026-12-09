@@ -63,7 +63,6 @@ rice_yield_gap/
 ├── reports/
 │   ├── figures/
 │   └── presentation/
-│       └── palay_yield_gap_presentation.pdf
 ├── src/
 │   ├── __init__.py
 │   ├── analyse.py
