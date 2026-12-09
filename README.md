@@ -35,22 +35,23 @@ Commands below are tested from a fresh clone in order:
 ```text
 rice_yield_gap/
 ├── data/
-│   ├── raw/                  # Read-only PSA OpenSTAT CSV exports (never edited)
-│   └── processed/            # Pipeline outputs: cleaned panel, yield panel, yield gaps
+│   ├── processed/
+│   └── raw/
 ├── notebooks/
-│   └── 01_analysis.ipynb     # Narrative walkthrough, diagnostics, and Figure 5
+│   └── 01_analysis.ipynb
 ├── reports/
-│   ├── figures/              # Saved 300 DPI figures (Figures 1–4 from pipeline; Figure 5 from notebook)
-│   └── presentation/         # Presentation slides and summary deliverables
+│   ├── figures/
+│   └── presentation/
+│       └── palay_yield_gap_presentation.pdf
 ├── src/
 │   ├── __init__.py
-│   ├── load.py               # Schema checks and raw CSV ingestion
-│   ├── clean.py              # Reshaping, geographic standardisation, and panel merge
-│   ├── analyse.py            # Yield (MT/ha), yield gaps, summaries, and trend checks
-│   ├── visualise.py          # Labelled Matplotlib/Seaborn figures
-│   └── pipeline.py           # End-to-end entry point (main)
+│   ├── analyse.py
+│   ├── clean.py
+│   ├── load.py
+│   ├── pipeline.py
+│   └── visualise.py
 ├── tests/
-│   └── test_pipeline.py      # Pytest invariants and hand-built fixtures
+│   └── test_pipeline.py
 ├── .gitignore
 ├── README.md
-└── requirements.txt          # Pinned package versions
+└── requirements.txt
