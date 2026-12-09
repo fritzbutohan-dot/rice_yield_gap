@@ -16,6 +16,9 @@ Across **83 matched Philippine provincial reporting units** (774 valid unit-year
 All raw inputs originate from the **Philippine Statistics Authority (PSA) OpenSTAT** portal (*Agriculture, Forestry, Fisheries > Crops > Palay and Corn*):
 * **Production:** Annual Palay Production by Ecosystem (Irrigated vs. Rainfed), Province, and Year (in Metric Tons).
 * **Area Harvested:** Annual Palay Area Harvested by Ecosystem (Irrigated vs. Rainfed), Province, and Year (in Hectares).
+* **Access Date & Terms:** Retrieved from PSA OpenSTAT (`openstat.psa.gov.ph`) in 2026. Data are official public-domain statistics published by the Philippine Statistics Authority and are reproduced with source attribution for academic analysis.
+
+> **Note on Raw Data & Exclusions:** Raw CSV exports are stored unmodified in `data/raw/` (`psa_palay_production.csv` and `psa_palay_area.csv`). Out of 870 potential reporting unit-year pairs (87 unique units × 10 years), 774 matched pairs had positive harvested area in both ecosystems; the remaining 96 unit-year pairs were excluded due to missing (`..`) PSA entries or zero harvested area (`0.00` ha, e.g., Batanes 2017–2025, Pampanga rainfed 2020–2025, and Biliran rainfed 2018–2022).
 
 > **Note on Raw Data:** Raw CSV exports are stored unmodified in `data/raw/` (`psa_palay_production.csv` and `psa_palay_area.csv`). If reproducing from scratch via OpenSTAT, export provincial-level annual tables covering 2016–2025 for both ecosystems and place them in `data/raw/` prior to running the pipeline.
 
@@ -26,7 +29,7 @@ Commands below are tested from a fresh clone in order:
 
 1. **Clone the repository and create a virtual environment:**
    ```bash
-   git clone [https://github.com/fritzbutohan-dot/rice_yield_gap.git](https://github.com/fritzbutohan-dot/rice_yield_gap.git)
+   git clone https://github.com/fritzbutohan-dot/rice_yield_gap.git
    cd rice_yield_gap
    python -m venv .venv
 
