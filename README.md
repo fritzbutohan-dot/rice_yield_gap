@@ -19,7 +19,11 @@ Across **83 matched Philippine provincial reporting units** (774 valid unit-year
 - **Mean yield gap:** 1.03 MT/ha (`1.0274 MT/ha`)
 - **Yield ratio:** 1.35×
 
-Over the ten-year period, the annual average yield gap narrowed descriptively by approximately **0.034 MT/ha per year** (\(R^2 = 0.84\)).
+Over the ten-year period, the annual average yield gap showed a descriptive downward linear trend of approximately **0.034 MT/ha per year** (\(R^2 = 0.84\)).
+
+The \(R^2\) value describes how well a straight-line model fits the **ten annual average yield-gap observations**, with one observation for each year from 2016 to 2025. It does not mean that irrigation explains 84% of palay yield variation.
+
+This trend is descriptive. It does not establish statistical significance, demonstrate a causal relationship between irrigation and yield, or prove that the yield gap will continue to decline.
 
 These findings describe observational administrative data. They do not establish that irrigation alone caused the yield difference. Reporting units also have unequal year coverage, ranging from 1 to 10 valid years.
 
@@ -79,11 +83,26 @@ data/
 
 ### Missing Data and Exclusions
 
-There are **870 potential reporting unit-year pairs** (87 unique reporting units × 10 years). Of these, **774 matched pairs** had valid records and positive harvested area for both irrigated and rainfed palay.
+There are **870 potential reporting unit-year pairs** (87 unique reporting units × 10 years). Of these, **774 matched pairs** had valid production and harvested-area records for both irrigated and rainfed palay.
 
-The remaining **96 pairs** were excluded because of missing PSA entries (`..`) or zero harvested area (`0.00` ha). Examples include Batanes (2017–2025), Pampanga rainfed (2020–2025), and Biliran rainfed (2018–2022).
+The remaining **96 pairs** were excluded from the paired yield-gap analysis.
 
-Only reporting unit-year pairs with valid irrigated and rainfed records and positive harvested area in both ecosystems are included in the yield-gap analysis.
+A valid matched pair requires:
+
+- Usable production data for irrigated palay.
+- Positive harvested area for irrigated palay.
+- Usable production data for rainfed palay.
+- Positive harvested area for rainfed palay.
+
+The PSA dataset uses `..` to indicate missing or unavailable entries. These are treated as missing values, not as zero production.
+
+An actual production value of `0.00` is different from a missing entry. When harvested area is positive, a recorded production value of zero is retained as a valid observation and produces a yield of zero.
+
+However, an observation with zero harvested area (`0.00` ha) cannot produce a valid yield because yield is calculated by dividing production by harvested area. Such observations are excluded from the yield calculation.
+
+Examples of incomplete records include Batanes (2017–2025), Pampanga rainfed (2020–2025), and Biliran rainfed (2018–2022).
+
+Only reporting unit-year pairs with usable production records and positive harvested area in both ecosystems are included in the paired yield-gap analysis.
 
 ---
 
@@ -110,6 +129,16 @@ Yield is calculated as:
 \text{Yield (MT/ha)} =
 \frac{\text{Production (MT)}}{\text{Area Harvested (ha)}}
 \]
+
+### Statistical Interpretation
+
+The annual trend analysis uses ten observations, corresponding to the annual average yield gap for each year from 2016 to 2025.
+
+A linear trend is fitted to these ten annual averages to describe the direction and approximate rate of change in the observed yield gap.
+
+The reported \(R^2 = 0.84\) indicates how closely the fitted straight line follows the ten annual averages. It is not a measure of the percentage of palay yield explained by irrigation.
+
+The trend is descriptive rather than causal or predictive. No conclusion about statistical significance or future yield-gap behavior is established by this linear fit.
 
 ---
 
@@ -183,11 +212,23 @@ python -m src.pipeline
 
 The pipeline loads and validates the raw PSA data, processes the records, performs the yield-gap analysis, and generates the project's outputs.
 
+### 7. Run the Analysis Notebook
+
+The project also includes a Jupyter notebook documenting the research question, methodology, cleaning and analysis decisions, visualizations, and interpretation of results.
+
+Open the notebook with:
+
+```bash
+jupyter notebook notebooks/01_analysis.ipynb
+```
+
+Run the notebook cells from top to bottom to reproduce the documented analysis. Make sure the required dependencies and raw PSA CSV files are available before running it.
+
 ---
 
 ## Generated Outputs
 
-After successfully running the pipeline, the following outputs are generated:
+After successfully running the pipeline, the following outputs are generated.
 
 ### Processed Data
 
@@ -206,7 +247,11 @@ Generated visualizations are saved in `reports/figures/`.
 
 These figures present the results of the yield-gap analysis, including yield comparisons, geographic variation, and annual trends.
 
-The `data/processed/` and `reports/figures/` directories are created automatically when the pipeline runs.
+### Presentation
+
+The `reports/presentation/` directory contains the project's presentation materials.
+
+The `data/processed/` and `reports/figures/` directories are created automatically when the pipeline runs. The presentation directory is used to organize presentation files.
 
 ---
 
@@ -215,12 +260,15 @@ The `data/processed/` and `reports/figures/` directories are created automatical
 ```text
 rice_yield_gap/
 ├── data/
-│   ├── raw/
-│   │   ├── psa_palay_area.csv
-│   │   └── psa_palay_production.csv
-│   └── processed/              # Generated by the pipeline
+│   ├── processed/
+│   └── raw/
+│       ├── psa_palay_area.csv
+│       └── psa_palay_production.csv
+├── notebooks/
+│   └── 01_analysis.ipynb
 ├── reports/
-│   └── figures/                # Generated by the pipeline
+│   ├── figures/
+│   └── presentation/
 ├── src/
 │   ├── __init__.py
 │   ├── analyse.py
@@ -235,12 +283,30 @@ rice_yield_gap/
 └── requirements.txt
 ```
 
+### Folder and File Descriptions
+
+| Folder or file | Purpose |
+|---|---|
+| `data/raw/` | Contains the original PSA production and area harvested CSV files. |
+| `data/processed/` | Stores cleaned datasets and generated analysis outputs. |
+| `notebooks/` | Contains the Jupyter notebook documenting the analysis. |
+| `reports/figures/` | Stores the generated data visualizations. |
+| `reports/presentation/` | Organizes the project presentation materials. |
+| `src/` | Contains the Python modules for data loading, cleaning, analysis, pipeline execution, and visualization. |
+| `tests/` | Contains automated tests for the project. |
+| `.gitignore` | Specifies files and folders Git should ignore. |
+| `requirements.txt` | Lists the Python dependencies and pinned package versions. |
+| `README.md` | Provides project documentation and instructions. |
+
 ---
 
 ## Limitations
 
 - The analysis uses aggregated PSA administrative statistics rather than farm-level observations.
 - The observed yield gap should not be interpreted as a causal estimate of the effect of irrigation.
-- Reporting units have unequal data coverage over the study period.
-- Missing records and zero harvested-area observations are excluded from the yield-gap calculations.
+- The annual linear trend is based on only ten annual averages and is descriptive, not a causal or predictive model.
+- The \(R^2\) value describes the fit of the linear trend to the ten annual averages; it does not represent the proportion of palay yield explained by irrigation.
+- Reporting units have unequal data coverage over the study period, ranging from 1 to 10 valid years.
+- Missing PSA entries and zero harvested-area observations are excluded from the paired yield-gap calculations.
+- Actual zero production is retained as a valid observation when harvested area is positive.
 - The results depend on the definitions, coverage, and reporting practices of the PSA source data.
