@@ -270,6 +270,23 @@ def test_compute_yields_guards_zero_area():
     assert np.isnan(out.loc[3, "yield_mt_ha"])
 
 
+def test_compute_yields_retains_zero_production():
+    """Check that zero production with positive area produces zero yield."""
+    sample = pd.DataFrame(
+        {
+            "province": ["Abra"],
+            "ecosystem": ["Rainfed"],
+            "year": [2016],
+            "production_mt": [0.0],
+            "area_ha": [10.0],
+        }
+    )
+
+    out = compute_yields(sample)
+
+    assert out.loc[0, "yield_mt_ha"] == pytest.approx(0.0)
+
+
 def test_compute_yield_gaps_calculation():
     """Check the irrigated-rainfed yield gap and percentage calculation."""
     yield_df = pd.DataFrame(
