@@ -1,4 +1,3 @@
-
 import numpy as np
 import pandas as pd
 import pytest
@@ -243,6 +242,90 @@ def test_clean_and_merge_rejects_negative_area():
             df_area=df_area,
             save_path=None,
         )
+
+
+def test_clean_and_merge_detects_unmatched_keys():
+    """Check that unmatched keys between production and area raise an error."""
+    production = pd.DataFrame({
+        "Ecosystem/Croptype": [
+            "Irrigated Palay",
+            "Irrigated Palay",
+        ],
+        "Geolocation": [
+            "....Cebu",
+            "....Bohol",
+        ],
+        "2016 Annual": [
+            "100",
+            "200",
+        ],
+    })
+
+    area = pd.DataFrame({
+        "Ecosystem/Croptype": [
+            "Irrigated Palay",
+        ],
+        "Geolocation": [
+            "....Cebu",
+        ],
+        "2016 Annual": [
+            "25",
+        ],
+    })
+
+    with pytest.raises(
+        ValueError,
+        match="unmatched keys",
+    ):
+        clean_and_merge(
+            df_prod=production,
+            df_area=area,
+            save_path=None,
+        )
+
+
+def test_clean_and_merge_preserves_matching_rows():
+    """Check that a valid merge preserves all matching keys without duplicates."""
+    production = pd.DataFrame({
+        "Ecosystem/Croptype": [
+            "Irrigated Palay",
+            "Irrigated Palay",
+        ],
+        "Geolocation": [
+            "....Cebu",
+            "....Bohol",
+        ],
+        "2016 Annual": [
+            "100",
+            "200",
+        ],
+    })
+
+    area = pd.DataFrame({
+        "Ecosystem/Croptype": [
+            "Irrigated Palay",
+            "Irrigated Palay",
+        ],
+        "Geolocation": [
+            "....Cebu",
+            "....Bohol",
+        ],
+        "2016 Annual": [
+            "25",
+            "50",
+        ],
+    })
+
+    result = clean_and_merge(
+        df_prod=production,
+        df_area=area,
+        save_path=None,
+    )
+
+    assert len(result) == 2
+    assert not result.duplicated(
+        ["province", "ecosystem", "year"]
+    ).any()
 
 
 def test_compute_yields_guards_zero_area():

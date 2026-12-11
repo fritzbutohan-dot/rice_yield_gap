@@ -1,4 +1,3 @@
-
 from pathlib import Path
 
 import pandas as pd
@@ -19,6 +18,33 @@ def _clean_province_name(series: pd.Series) -> pd.Series:
         .str.replace(r"\s+", " ", regex=True)
         .str.strip()
     )
+
+
+def check_geographic_name_collisions(
+    original_names: pd.Series,
+) -> pd.DataFrame:
+    """Identify different original labels that normalize to one name."""
+    mapping = pd.DataFrame({
+        "original": original_names.dropna().unique()
+    })
+
+    mapping["standardized"] = _clean_province_name(
+        mapping["original"]
+    )
+
+    collisions = (
+        mapping.groupby("standardized")["original"]
+        .agg(list)
+        .reset_index()
+    )
+
+    collisions["original_count"] = (
+        collisions["original"].apply(len)
+    )
+
+    return collisions.loc[
+        collisions["original_count"] > 1
+    ].reset_index(drop=True)
 
 
 def _tidy_psa_table(
@@ -86,12 +112,32 @@ def clean_and_merge(
         value_name="area_ha",
     )
 
-    panel = pd.merge(
+    key_columns = ["province", "ecosystem", "year"]
+
+    merged = pd.merge(
         prod_long,
         area_long,
-        on=["province", "ecosystem", "year"],
-        how="inner",
+        on=key_columns,
+        how="outer",
         validate="one_to_one",
+        indicator=True,
+    )
+
+    unmatched = merged.loc[
+        merged["_merge"] != "both",
+        key_columns + ["_merge"],
+    ]
+
+    if not unmatched.empty:
+        raise ValueError(
+            "Production and area datasets contain unmatched keys.\n"
+            f"{unmatched.to_string(index=False)}"
+        )
+
+    panel = (
+        merged.loc[merged["_merge"] == "both"]
+        .drop(columns="_merge")
+        .copy()
     )
 
     # Negative production or area values are invalid for this analysis.
@@ -102,8 +148,6 @@ def clean_and_merge(
         raise ValueError("Negative harvested-area values found.")
 
     # Ensure one row per reporting unit, ecosystem, and year.
-    key_columns = ["province", "ecosystem", "year"]
-
     if panel.duplicated(subset=key_columns).any():
         raise ValueError(
             "Duplicate reporting-unit, ecosystem, and year records found."
