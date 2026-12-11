@@ -12,7 +12,7 @@ Among Philippine provincial reporting units with valid matched irrigated and rai
 
 ### Key Findings
 
-Across **83 matched Philippine provincial reporting units** (774 valid unit-year pairs from 2016 to 2025), irrigated palay consistently outyielded rainfed palay.
+Across 83 matched provincial reporting units, irrigated palay had a higher average yield than rainfed palay, with an equal-reporting-unit-weighted mean difference of 1.0274 MT/ha. Although the overall difference was positive, seven of the 774 matched reporting-unit-year observations recorded higher rainfed yields.
 
 - **Irrigated mean yield:** 4.00 MT/ha (`4.0001 MT/ha`)
 - **Rainfed mean yield:** 2.97 MT/ha (`2.9727 MT/ha`)
