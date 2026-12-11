@@ -119,16 +119,15 @@ The analysis follows an end-to-end data-processing pipeline:
 
 The yield gap is calculated as:
 
-\[
+$$
 \text{Yield Gap} = \text{Irrigated Yield} - \text{Rainfed Yield}
-\]
+$$
 
 Yield is calculated as:
 
-\[
-\text{Yield (MT/ha)} =
-\frac{\text{Production (MT)}}{\text{Area Harvested (ha)}}
-\]
+$$
+\text{Yield (MT/ha)} = \frac{\text{Production (MT)}}{\text{Area Harvested (ha)}}
+$$
 
 ### Statistical Interpretation
 
