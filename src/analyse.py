@@ -11,7 +11,7 @@ YIELD_GAP_FILE = PROCESSED_DIR / "palay_yield_gaps.csv"
 
 
 def compute_yields(df: pd.DataFrame) -> pd.DataFrame:
-    """Calculate yield (MT/ha), avoiding division by zero."""
+    """Calculate palay yield (MT/ha), avoiding division by zero."""
     out = df.copy()
 
     out["yield_mt_ha"] = np.nan
@@ -26,7 +26,7 @@ def compute_yields(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def compute_yield_gaps(df_yield: pd.DataFrame) -> pd.DataFrame:
-    """Pivot ecosystems side-by-side and compute irrigated-vs-rainfed yield gaps."""
+    """Match irrigated and rainfed yields and calculate their differences."""
     pivoted = df_yield.pivot(
         index=["province", "year"],
         columns="ecosystem",
@@ -59,7 +59,10 @@ def compute_yield_gaps(df_yield: pd.DataFrame) -> pd.DataFrame:
 
 
 def summarise_provinces(df_gaps: pd.DataFrame) -> pd.DataFrame:
-    """Compute reporting-unit mean yields, gap, and matched years."""
+    """
+    Calculate mean yields, mean yield gap, and matched years
+    for each provincial reporting unit.
+    """
     valid = df_gaps.dropna(subset=["yield_gap_mt_ha"])
 
     return (
@@ -75,17 +78,33 @@ def summarise_provinces(df_gaps: pd.DataFrame) -> pd.DataFrame:
     )
 
 
-def compute_equal_province_summary(df_gaps: pd.DataFrame) -> dict[str, float]:
-    """Calculate equal-reporting-unit-weighted overall means and yield ratio."""
-    prov_summary = summarise_provinces(df_gaps)
+def compute_equal_province_summary(
+    df_gaps: pd.DataFrame,
+) -> dict[str, float]:
+    """
+    Calculate equal-reporting-unit-weighted mean yields,
+    mean yield gap, and yield ratio.
 
-    mean_irr = float(prov_summary["mean_irrigated_yield"].mean())
-    mean_rain = float(prov_summary["mean_rainfed_yield"].mean())
-    mean_gap = float(prov_summary["mean_yield_gap"].mean())
+    Each reporting unit receives equal weight after its
+    own mean values have been calculated.
+    """
+    reporting_unit_summary = summarise_provinces(df_gaps)
+
+    mean_irr = float(
+        reporting_unit_summary["mean_irrigated_yield"].mean()
+    )
+    mean_rain = float(
+        reporting_unit_summary["mean_rainfed_yield"].mean()
+    )
+    mean_gap = float(
+        reporting_unit_summary["mean_yield_gap"].mean()
+    )
 
     return {
-        "n_provinces": int(len(prov_summary)),
-        "n_matched_obs": int(df_gaps["yield_gap_mt_ha"].notna().sum()),
+        "n_provinces": int(len(reporting_unit_summary)),
+        "n_matched_obs": int(
+            df_gaps["yield_gap_mt_ha"].notna().sum()
+        ),
         "equal_province_irrigated_mt_ha": round(mean_irr, 4),
         "equal_province_rainfed_mt_ha": round(mean_rain, 4),
         "equal_province_gap_mt_ha": round(mean_gap, 4),
@@ -100,7 +119,7 @@ def compute_equal_province_summary(df_gaps: pd.DataFrame) -> dict[str, float]:
 def compute_annual_trend(
     df_gaps: pd.DataFrame,
 ) -> tuple[pd.DataFrame, dict[str, float]]:
-    """Compute annual mean yield gap and fit a descriptive linear trend."""
+    """Calculate annual mean yield gaps and a descriptive linear trend."""
     valid = df_gaps.dropna(subset=["yield_gap_mt_ha"])
 
     annual = (
@@ -116,7 +135,9 @@ def compute_annual_trend(
     )
 
     if len(annual) < 2:
-        raise ValueError("At least two years are required to compute a trend.")
+        raise ValueError(
+            "At least two years are required to compute a trend."
+        )
 
     x = annual["year"].to_numpy(dtype=float)
     y = annual["mean_yield_gap"].to_numpy(dtype=float)
@@ -137,7 +158,10 @@ def run_balanced_panel_sensitivity(
     df_gaps: pd.DataFrame,
     years_required: set[int] | None = None,
 ) -> dict[str, object]:
-    """Restrict analysis to reporting units with valid data in every required year."""
+    """
+    Restrict the analysis to reporting units with valid data
+    in every required year.
+    """
     valid = df_gaps.dropna(subset=["yield_gap_mt_ha"])
 
     if years_required is None:
@@ -146,15 +170,21 @@ def run_balanced_panel_sensitivity(
     years_per_prov = valid.groupby("province")["year"].agg(set)
 
     balanced_provs = years_per_prov[
-        years_per_prov.apply(lambda yrs: years_required.issubset(yrs))
+        years_per_prov.apply(
+            lambda years: years_required.issubset(years)
+        )
     ].index.tolist()
 
     balanced_gaps = valid[
         valid["province"].isin(balanced_provs)
     ].copy()
 
-    balanced_annual, balanced_trend = compute_annual_trend(balanced_gaps)
-    balanced_equal = compute_equal_province_summary(balanced_gaps)
+    balanced_annual, balanced_trend = compute_annual_trend(
+        balanced_gaps
+    )
+    balanced_equal = compute_equal_province_summary(
+        balanced_gaps
+    )
 
     return {
         "balanced_provinces": balanced_provs,
@@ -170,7 +200,7 @@ def run_analysis(
     yield_out_path: Path = YIELD_PANEL_FILE,
     gap_out_path: Path = YIELD_GAP_FILE,
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
-    """Load cleaned panel, compute yields and gaps, and save outputs."""
+    """Load the cleaned panel, calculate yields and gaps, and save outputs."""
     df_clean = pd.read_csv(input_path)
 
     df_yield = compute_yields(df_clean)
@@ -190,21 +220,39 @@ if __name__ == "__main__":
     results = run_pipeline()
     yield_gaps = results["yield_gaps"]
 
-    print("=== Equal-Province-Weighted Overall Summary (2016-2025) ===")
+    print(
+        "=== Equal-Reporting-Unit-Weighted Overall Summary "
+        "(2016–2025) ==="
+    )
+
     equal_stats = compute_equal_province_summary(yield_gaps)
 
     for key, value in equal_stats.items():
         print(f"  {key}: {value}")
 
     print("\n=== Main Panel Annual Summary & Linear Trend ===")
+
     annual_df, main_trend = compute_annual_trend(yield_gaps)
+
+    annual_df = annual_df.rename(
+        columns={"provinces": "reporting_units"}
+    )
 
     print(annual_df.round(3).to_string(index=False))
     print("Main panel trend:", main_trend)
 
     print("\n=== Balanced-Panel Sensitivity Check ===")
+
     balanced = run_balanced_panel_sensitivity(yield_gaps)
 
-    print(f"Provinces present in all years: {len(balanced['balanced_provinces'])}")
-    print("Balanced equal-province summary:", balanced["balanced_equal_summary"])
+    print(
+        "Reporting units present in all years:",
+        len(balanced["balanced_provinces"]),
+    )
+
+    print(
+        "Balanced equal-reporting-unit summary:",
+        balanced["balanced_equal_summary"],
+    )
+
     print("Balanced panel trend:", balanced["balanced_trend"])
