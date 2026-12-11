@@ -43,8 +43,8 @@ The pipeline requires two PSA CSV exports:
 
 | File name | Description |
 |---|---|
-| `psa_palay_production.csv` | Annual palay production by ecosystem and provincial reporting unit |
 | `psa_palay_area.csv` | Annual palay area harvested by ecosystem and provincial reporting unit |
+| `psa_palay_production.csv` | Annual palay production by ecosystem and provincial reporting unit |
 
 Both files must be placed in the `data/raw/` directory. Keep the original PSA CSV exports unmodified; the pipeline performs the necessary loading and cleaning steps.
 
@@ -73,8 +73,8 @@ The expected raw-data directory should look like this:
 ```text
 data/
 └── raw/
-    ├── psa_palay_production.csv
-    └── psa_palay_area.csv
+    ├── psa_palay_area.csv
+    └── psa_palay_production.csv
 ```
 
 ### Missing Data and Exclusions
@@ -133,8 +133,8 @@ pip install -r requirements.txt
 Make sure the two required PSA CSV files are available in `data/raw/`:
 
 ```text
-data/raw/psa_palay_production.csv
 data/raw/psa_palay_area.csv
+data/raw/psa_palay_production.csv
 ```
 
 If they are not included in the repository, follow the download instructions in the **Raw Data Files** section above.
