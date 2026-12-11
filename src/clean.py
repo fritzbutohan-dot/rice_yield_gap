@@ -1,5 +1,6 @@
+
 from pathlib import Path
-import re
+
 import pandas as pd
 
 from src.load import load_raw_data
@@ -9,7 +10,7 @@ OUTPUT_FILE = PROCESSED_DIR / "palay_panel.csv"
 
 
 def _clean_province_name(series: pd.Series) -> pd.Series:
-    """Strip leading PSA dots, trailing footnote markers (e.g., 'a/', 'b/'), and extra spaces."""
+    """Remove PSA dots, footnote suffixes, and extra spaces from names."""
     return (
         series.astype(str)
         .str.lstrip(".")
@@ -20,8 +21,11 @@ def _clean_province_name(series: pd.Series) -> pd.Series:
     )
 
 
-def _tidy_psa_table(df: pd.DataFrame, value_name: str) -> pd.DataFrame:
-    """Melt a wide PSA table into long format, standardize province names, and coerce values."""
+def _tidy_psa_table(
+    df: pd.DataFrame,
+    value_name: str,
+) -> pd.DataFrame:
+    """Convert a wide PSA table into a cleaned long-format table."""
     tidy = df.melt(
         id_vars=["Ecosystem/Croptype", "Geolocation"],
         var_name="year_label",
@@ -29,22 +33,38 @@ def _tidy_psa_table(df: pd.DataFrame, value_name: str) -> pd.DataFrame:
     )
 
     tidy["province"] = _clean_province_name(tidy["Geolocation"])
+
     tidy["ecosystem"] = (
         tidy["Ecosystem/Croptype"]
         .str.replace(" Palay", "", regex=False)
         .str.strip()
     )
-    tidy["year"] = tidy["year_label"].str.extract(r"(\d{4})")[0].astype(int)
-    tidy[value_name] = pd.to_numeric(tidy[value_name], errors="coerce")
 
-    # Collapse any split records created after stripping footnote suffixes
-    # (e.g., merging 'Negros Occidental' and 'Negros Occidental a/' into one row per year)
-    tidy = (
-        tidy.groupby(["province", "ecosystem", "year"], as_index=False, sort=False)
-        .agg({value_name: lambda s: s.sum(min_count=1)})
+    tidy["year"] = (
+        tidy["year_label"]
+        .str.extract(r"(\d{4})")[0]
+        .astype(int)
     )
 
-    return tidy[["province", "ecosystem", "year", value_name]]
+    tidy[value_name] = pd.to_numeric(
+        tidy[value_name],
+        errors="coerce",
+    )
+
+    # Combine PSA footnote-split records after standardizing names.
+    # Example: "Negros Occidental" and "Negros Occidental a/".
+    tidy = (
+        tidy.groupby(
+            ["province", "ecosystem", "year"],
+            as_index=False,
+            sort=False,
+        )
+        .agg({value_name: lambda values: values.sum(min_count=1)})
+    )
+
+    return tidy[
+        ["province", "ecosystem", "year", value_name]
+    ]
 
 
 def clean_and_merge(
@@ -52,12 +72,19 @@ def clean_and_merge(
     df_area: pd.DataFrame | None = None,
     save_path: Path | None = OUTPUT_FILE,
 ) -> pd.DataFrame:
-    """Clean raw production and area tables, merge into one panel, and save."""
+    """Clean and merge production and harvested-area data."""
     if df_prod is None or df_area is None:
         df_prod, df_area = load_raw_data()
 
-    prod_long = _tidy_psa_table(df_prod, value_name="production_mt")
-    area_long = _tidy_psa_table(df_area, value_name="area_ha")
+    prod_long = _tidy_psa_table(
+        df_prod,
+        value_name="production_mt",
+    )
+
+    area_long = _tidy_psa_table(
+        df_area,
+        value_name="area_ha",
+    )
 
     panel = pd.merge(
         prod_long,
@@ -67,7 +94,25 @@ def clean_and_merge(
         validate="one_to_one",
     )
 
-    panel = panel.sort_values(["province", "ecosystem", "year"]).reset_index(drop=True)
+    # Negative production or area values are invalid for this analysis.
+    if (panel["production_mt"].dropna() < 0).any():
+        raise ValueError("Negative production values found.")
+
+    if (panel["area_ha"].dropna() < 0).any():
+        raise ValueError("Negative harvested-area values found.")
+
+    # Ensure one row per reporting unit, ecosystem, and year.
+    key_columns = ["province", "ecosystem", "year"]
+
+    if panel.duplicated(subset=key_columns).any():
+        raise ValueError(
+            "Duplicate reporting-unit, ecosystem, and year records found."
+        )
+
+    panel = (
+        panel.sort_values(key_columns)
+        .reset_index(drop=True)
+    )
 
     if save_path is not None:
         save_path.parent.mkdir(parents=True, exist_ok=True)
@@ -78,9 +123,14 @@ def clean_and_merge(
 
 if __name__ == "__main__":
     df_clean = clean_and_merge()
-    print(f"Saved clean panel: {df_clean.shape[0]} rows x {df_clean.shape[1]} cols")
-    print(f"Unique geolocations: {df_clean['province'].nunique()}")
-    print(f"Years:               {df_clean['year'].min()} - {df_clean['year'].max()}")
-    print(f"Ecosystems:          {df_clean['ecosystem'].unique().tolist()}")
+
+    print(
+        f"Saved clean panel: "
+        f"{df_clean.shape[0]} rows x {df_clean.shape[1]} cols"
+    )
+    print(f"Unique reporting units: {df_clean['province'].nunique()}")
+    print(f"Years: {df_clean['year'].min()} - {df_clean['year'].max()}")
+    print(f"Ecosystems: {df_clean['ecosystem'].unique().tolist()}")
+
     print("Missing values per column:")
     print(df_clean.isna().sum().to_string())
