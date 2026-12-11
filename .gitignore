@@ -5,31 +5,21 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 
-# Data
-# Ignore generated and raw data by default, then allow required CSV files.
-
+# Data: keep raw and processed CSV files
 /data/*
 !/data/raw/
 /data/raw/*
 !/data/raw/*.csv
-!/data/raw/.gitkeep
-
 !/data/processed/
 /data/processed/*
 !/data/processed/*.csv
-!/data/processed/.gitkeep
 
-# Reports
-# Keep generated figures and presentation files.
-
+# Reports: keep figures and presentation files
 /reports/*
 !/reports/figures/
 /reports/figures/*
 !/reports/figures/*.png
-!/reports/figures/.gitkeep
-
 !/reports/presentation/
 /reports/presentation/*
 !/reports/presentation/*.pdf
 !/reports/presentation/*.pptx
-!/reports/presentation/.gitkeep
