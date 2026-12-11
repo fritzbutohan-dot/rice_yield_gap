@@ -1,53 +1,161 @@
 # Philippine Palay Yield Gap Analysis (2016–2025)
 
 ## What It Is
-This project measures the observed yield gap between **irrigated palay** and **rainfed palay** across Philippine provincial reporting units from 2016 to 2025, examining both geographic variation and the annual trend over the ten-year period. It uses official annual production (metric tons) and area harvested (hectares) records from the Philippine Statistics Authority (PSA) OpenSTAT database.
+
+This project measures the observed yield gap between **irrigated palay** and **rainfed palay** across Philippine provincial reporting units from 2016 to 2025. It examines geographic variation in the yield gap and how the annual average gap changes over the ten-year period.
+
+The analysis uses official annual palay production (metric tons) and area harvested (hectares) records from the Philippine Statistics Authority (PSA) OpenSTAT database.
 
 ### Research Question
+
 Among Philippine provincial reporting units with valid matched irrigated and rainfed records from 2016 to 2025, what is the observed yield gap (MT/ha) between irrigated and rainfed palay, how does it vary across reporting units, and how does the annual average gap change over time?
 
 ### Key Finding
-Across **83 matched Philippine provincial reporting units** (774 valid unit-year pairs from 2016 to 2025), **irrigated palay consistently outyielded rainfed palay** at an equal-unit-weighted mean of **4.00 MT/ha** (`4.0001 MT/ha`) compared to **2.97 MT/ha** (`2.9727 MT/ha`) for rainfed palay—a mean yield gap of **1.03 MT/ha** (`1.0274 MT/ha`, or a **1.35×** yield ratio). Over the ten-year period, the annual average gap narrowed descriptively at **−0.034 MT/ha per year** ($R^2 = 0.84$), though these observational administrative aggregates do not establish causal effects of irrigation and reflect unequal year coverage (1–10 years) across units.
+
+Across **83 matched Philippine provincial reporting units** (774 valid unit-year pairs from 2016 to 2025), irrigated palay consistently outyielded rainfed palay.
+
+- **Irrigated mean yield:** 4.00 MT/ha (`4.0001 MT/ha`)
+- **Rainfed mean yield:** 2.97 MT/ha (`2.9727 MT/ha`)
+- **Mean yield gap:** 1.03 MT/ha (`1.0274 MT/ha`)
+- **Yield ratio:** 1.35×
+
+Over the ten-year period, the annual average yield gap narrowed descriptively by approximately **0.034 MT/ha per year** (\(R^2 = 0.84\)).
+
+These findings describe observational administrative data. They do not establish that irrigation alone caused the yield difference. Reporting units also have unequal year coverage, ranging from 1 to 10 valid years.
 
 ---
 
-## Data Source & Provenance
-All raw inputs originate from the **Philippine Statistics Authority (PSA) OpenSTAT** portal (*Agriculture, Forestry, Fisheries > Crops > Palay and Corn*):
-- **Production:** Annual Palay Production by Ecosystem (Irrigated vs. Rainfed), Province, and Year (in Metric Tons).
-- **Area Harvested:** Annual Palay Area Harvested by Ecosystem (Irrigated vs. Rainfed), Province, and Year (in Hectares).
-- **Access Date & Terms:** Retrieved from PSA OpenSTAT (`openstat.psa.gov.ph`) in 2026. Data are official public-domain statistics published by the Philippine Statistics Authority and are reproduced with source attribution for academic analysis.
+## Data Source and Provenance
 
-> **Note on Raw Data & Exclusions:** Raw CSV exports are stored unmodified in `data/raw/` (`psa_palay_production.csv` and `psa_palay_area.csv`). Out of 870 potential reporting unit-year pairs (87 unique units × 10 years), 774 matched pairs had positive harvested area in both ecosystems; the remaining 96 unit-year pairs were excluded due to missing (`..`) PSA entries or zero harvested area (`0.00` ha, e.g., Batanes 2017–2025, Pampanga rainfed 2020–2025, and Biliran rainfed 2018–2022). If reproducing from scratch via OpenSTAT, export provincial-level annual tables covering 2016–2025 for both ecosystems into `data/raw/` prior to running the pipeline.
+All raw inputs originate from the **Philippine Statistics Authority (PSA) OpenSTAT** portal:
+
+- **Portal:** [PSA OpenSTAT](https://openstat.psa.gov.ph/)
+- **Subject area:** Agriculture, Forestry, Fisheries → Crops → Palay and Corn
+- **Production data:** Palay production by ecosystem/croptype, geography, and year (metric tons).
+- **Area harvested data:** Palay area harvested by ecosystem/croptype, geography, and year (hectares).
+- **Access period:** 2026
+
+The data are official statistics published by the Philippine Statistics Authority and are used with source attribution for academic analysis.
+
+### Raw Data Files
+
+The pipeline requires two PSA CSV exports:
+
+| File name | Description |
+|---|---|
+| `psa_palay_production.csv` | Annual palay production by ecosystem and provincial reporting unit |
+| `psa_palay_area.csv` | Annual palay area harvested by ecosystem and provincial reporting unit |
+
+Both files must be placed in the `data/raw/` directory. Keep the original PSA CSV exports unmodified; the pipeline performs the necessary loading and cleaning steps.
+
+### How to Download the Raw Data
+
+If the raw CSV files are not included in your repository clone, download them from PSA OpenSTAT:
+
+1. Open the [PSA OpenSTAT table list](https://openstat.psa.gov.ph/PXWeb/pxweb/en/DB/DB__2E__CS/?tablelist=true).
+2. Locate the palay and corn table for **Volume of Production in Metric Tons**.
+3. Select the following values:
+   - **Ecosystem/Croptype:** Irrigated Palay and Rainfed Palay
+   - **Geolocation:** Provincial reporting units
+   - **Year:** 2016 through 2025
+   - **Period:** Annual
+4. Generate the table and export or download the results as a CSV file.
+5. Repeat the process for the palay and corn table for **Area Harvested in Hectares**, using the same selections.
+6. Rename the downloaded files exactly as follows:
+   - Production export: `psa_palay_production.csv`
+   - Area harvested export: `psa_palay_area.csv`
+7. Place both files inside `data/raw/`.
+
+**Important:** Use the original PSA CSV exports rather than opening and resaving them in spreadsheet software. The data loader expects the PSA export structure, including its metadata rows, semicolon-separated values, and annual column names. It also validates the selected ecosystems and provincial reporting units. Changing the file structure or column names may cause the pipeline to stop with a validation error.
+
+The expected raw-data directory should look like this:
+
+```text
+data/
+└── raw/
+    ├── psa_palay_production.csv
+    └── psa_palay_area.csv
+```
+
+### Missing Data and Exclusions
+
+There are **870 potential reporting unit-year pairs** (87 unique reporting units × 10 years). Of these, **774 matched pairs** had valid records and positive harvested area for both irrigated and rainfed palay.
+
+The remaining **96 pairs** were excluded because of missing PSA entries (`..`) or zero harvested area (`0.00` ha). Examples include Batanes (2017–2025), Pampanga rainfed (2020–2025), and Biliran rainfed (2018–2022).
+
+Only reporting unit-year pairs with valid irrigated and rainfed records and positive harvested area in both ecosystems are included in the yield-gap analysis.
 
 ---
 
-## How to Run It
-Commands below are tested from a fresh clone in order:
+## How to Run the Project
 
-1. **Clone the repository and create a virtual environment:**
-   ```bash
-   git clone https://github.com/fritzbutohan-dot/rice_yield_gap.git
-   cd rice_yield_gap
-   python -m venv .venv
-   ```
+The following commands are intended to reproduce the analysis from a fresh repository clone.
 
-2. **Activate the virtual environment and install pinned dependencies:**
-   * **Windows (PowerShell):**
-     ```powershell
-     .venv\Scripts\Activate.ps1
-     pip install -r requirements.txt
-     ```
-   * **macOS / Linux:**
-     ```bash
-     source .venv/bin/activate
-     pip install -r requirements.txt
-     ```
+### 1. Clone the Repository
 
-3. **Run the test suite and end-to-end pipeline:**
-   ```bash
-   python -m pytest -q
-   python -m src.pipeline
-   ```
+```bash
+git clone https://github.com/fritzbutohan-dot/rice_yield_gap.git
+cd rice_yield_gap
+```
+
+### 2. Create and Activate a Virtual Environment
+
+Create the environment:
+
+```bash
+python -m venv .venv
+```
+
+Activate it using the instructions for your operating system.
+
+**Windows (PowerShell):**
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+**macOS / Linux:**
+
+```bash
+source .venv/bin/activate
+```
+
+### 3. Install Dependencies
+
+Install the project dependencies using the pinned versions in `requirements.txt`:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Prepare the Raw Data
+
+Make sure the two required PSA CSV files are available in `data/raw/`:
+
+```text
+data/raw/psa_palay_production.csv
+data/raw/psa_palay_area.csv
+```
+
+If they are not included in the repository, follow the download instructions in the **Raw Data Files** section above.
+
+### 5. Run the Tests
+
+Run the test suite to check the project's data-processing and analysis functions:
+
+```bash
+python -m pytest -q
+```
+
+### 6. Run the Analysis Pipeline
+
+Execute the complete pipeline:
+
+```bash
+python -m src.pipeline
+```
+
+The pipeline loads and validates the raw PSA data, processes the records, performs the yield-gap analysis, and generates the project's outputs.
 
 ---
 
@@ -58,6 +166,8 @@ rice_yield_gap/
 ├── data/
 │   ├── processed/
 │   └── raw/
+│       ├── psa_palay_area.csv
+│       └── psa_palay_production.csv
 ├── notebooks/
 │   └── 01_analysis.ipynb
 ├── reports/
@@ -76,3 +186,14 @@ rice_yield_gap/
 ├── README.md
 └── requirements.txt
 ```
+
+---
+
+## Limitations
+
+- The analysis uses aggregated PSA administrative statistics rather than farm-level observations.
+- The observed yield gap should not be interpreted as a causal estimate of the effect of irrigation.
+- Reporting units have unequal data coverage over the study period.
+- Missing records and zero harvested-area observations are excluded from the yield-gap calculations.
+- The results depend on the definitions, coverage, and reporting practices of the PSA source data.
+
