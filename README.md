@@ -264,7 +264,8 @@ rice_yield_gap/
 │       ├── psa_palay_area.csv
 │       └── psa_palay_production.csv
 ├── notebooks/
-│   └── 01_analysis.ipynb
+│   ├── 01_analysis.ipynb
+│   └── 02_reproduction_guide.ipynb
 ├── reports/
 │   ├── figures/
 │   └── presentation/
